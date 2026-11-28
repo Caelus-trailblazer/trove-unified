@@ -9658,12 +9658,20 @@
       "category": "utilities",
       "beta": false,
       "screenshotURLs": [],
-      "version": "2.1.8",
-      "versionDate": "2026-11-16",
-      "versionDescription": "• BuildBox updated to v2.1.8",
-      "size": 25079319,
-      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+      "version": "2.1.9",
+      "versionDate": "2026-11-28",
+      "versionDescription": "• BuildBox updated to v2.1.9",
+      "size": 27614211,
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
       "versions": [
+        {
+          "version": "2.1.9",
+          "date": "2026-11-28",
+          "localizedDescription": "• BuildBox updated to v2.1.9",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "2.1.8",
           "date": "2026-11-16",
@@ -9820,12 +9828,20 @@
       "category": "utilities",
       "beta": false,
       "screenshotURLs": [],
-      "version": "1.0.5",
-      "versionDate": "2026-11-02",
-      "versionDescription": "Effect presets (Soft/Medium/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows.",
-      "size": 889664,
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Layers.v1.0.5.ipa",
+      "version": "1.0.7",
+      "versionDate": "2026-11-28",
+      "versionDescription": "• Layers updated to v1.0.7",
+      "size": 4141702,
+      "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
       "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-11-28",
+          "localizedDescription": "• Layers updated to v1.0.7",
+          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "size": 4141702,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.5",
           "date": "2026-11-02",
@@ -9841,6 +9857,70 @@
           "NSPhotoLibraryAddUsageDescription": "Layers saves your finished wallpaper to Photos so you can set it as your Home Screen wallpaper."
         }
       }
+    },
+    {
+      "name": "FitnessAI",
+      "type": 1,
+      "bundleID": "com.jakemor.firness-ai",
+      "bundleIdentifier": "com.jakemor.firness-ai",
+      "version": "26.0",
+      "versionDate": "2026-11-29",
+      "fullDate": "20261129040333",
+      "size": 107918687,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png"
+    },
+    {
+      "name": "Drafts",
+      "type": 1,
+      "bundleID": "com.agiletortoise.Drafts5",
+      "bundleIdentifier": "com.agiletortoise.Drafts5",
+      "version": "55.0.1",
+      "versionDate": "2026-11-29",
+      "fullDate": "20261129031720",
+      "size": 51693209,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Drafts_55.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Drafts_55.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png"
+    },
+    {
+      "name": "Hevy",
+      "type": 1,
+      "bundleID": "com.hevyapp.hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "version": "3.3.0",
+      "versionDate": "2026-11-29",
+      "fullDate": "20261129023543",
+      "size": 147684210,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
+    },
+    {
+      "name": "Analogue",
+      "type": 1,
+      "bundleID": "Cristian-Teichner.Analogue",
+      "bundleIdentifier": "Cristian-Teichner.Analogue",
+      "version": "1.7",
+      "versionDate": "2026-11-28",
+      "fullDate": "20261128232326",
+      "size": 76072084,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png"
     },
     {
       "name": "MapleReadCX",
@@ -11411,22 +11491,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.post.png"
     },
     {
-      "name": "Hevy",
-      "type": 1,
-      "bundleID": "com.hevyapp.hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "version": "3.2.8",
-      "versionDate": "2026-11-20",
-      "fullDate": "20261120064229",
-      "size": 144213954,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Hevy_3.2.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Hevy_3.2.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
-    },
-    {
       "name": "Luminar",
       "type": 1,
       "bundleID": "com.skylum.luminaripad",
@@ -11649,22 +11713,6 @@
       "localizedDescription": "Injected with ThreadsPulse",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.burbn.barcelona.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.burbn.barcelona.png"
-    },
-    {
-      "name": "Drafts",
-      "type": 1,
-      "bundleID": "com.agiletortoise.Drafts5",
-      "bundleIdentifier": "com.agiletortoise.Drafts5",
-      "version": "55.0",
-      "versionDate": "2026-11-19",
-      "fullDate": "20261119041651",
-      "size": 51609505,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/Drafts_55.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/Drafts_55.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png"
     },
     {
       "name": "CLIME",
@@ -13315,22 +13363,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fujixweekly.fujixweeklyrecipes.png"
     },
     {
-      "name": "FitnessAI",
-      "type": 1,
-      "bundleID": "com.jakemor.firness-ai",
-      "bundleIdentifier": "com.jakemor.firness-ai",
-      "version": "25.4",
-      "versionDate": "2026-10-21",
-      "fullDate": "20261021173458",
-      "size": 108898348,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/FitnessAI_25.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/FitnessAI_25.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png"
-    },
-    {
       "name": "Evermusic",
       "type": 1,
       "bundleID": "com.leshko.cloudplayer",
@@ -13601,22 +13633,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png"
-    },
-    {
-      "name": "Analogue",
-      "type": 1,
-      "bundleID": "Cristian-Teichner.Analogue",
-      "bundleIdentifier": "Cristian-Teichner.Analogue",
-      "version": "1.6.0",
-      "versionDate": "2026-09-20",
-      "fullDate": "20260920205614",
-      "size": 591313878,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-09-2026/Analogue_1.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-09-2026/Analogue_1.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png"
     },
     {
       "name": "Peachy",
