@@ -9859,6 +9859,38 @@
       }
     },
     {
+      "name": "UHF",
+      "type": 1,
+      "bundleID": "com.nakiostudio.uhf.ios",
+      "bundleIdentifier": "com.nakiostudio.uhf.ios",
+      "version": "2.11.0",
+      "versionDate": "2026-12-03",
+      "fullDate": "20261203062420",
+      "size": 86144997,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.nakiostudio.uhf.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.nakiostudio.uhf.ios.png"
+    },
+    {
+      "name": "Pinterest",
+      "type": 1,
+      "bundleID": "pinterest",
+      "bundleIdentifier": "pinterest",
+      "version": "14.46",
+      "versionDate": "2026-12-02",
+      "fullDate": "20261202225544",
+      "size": 188656976,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Pinterest_14.46_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Pinterest_14.46_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png"
+    },
+    {
       "name": "MobileScanner",
       "type": 1,
       "bundleID": "com.glority.everlens",
@@ -14929,22 +14961,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png"
-    },
-    {
-      "name": "Pinterest",
-      "type": 1,
-      "bundleID": "pinterest",
-      "bundleIdentifier": "pinterest",
-      "version": "14.20",
-      "versionDate": "2026-05-30",
-      "fullDate": "20260530025321",
-      "size": 126605999,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Pinterest_14.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Pinterest_14.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png"
     },
     {
       "name": "Benky",
@@ -22051,12 +22067,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11458",
-          "marketingVersion": "3.4.0-alpha.20261202.10657b5",
-          "date": "2026-12-02",
-          "localizedDescription": "Alpha build 10657b5 · 2026-12-02\n\nChanges in this build:\n• Pin SkinKit 0.14.0 in Provenance and both skin testers\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11473",
+          "marketingVersion": "3.4.0-alpha.20261203.de88cbc",
+          "date": "2026-12-03",
+          "localizedDescription": "Alpha build de88cbc · 2026-12-03\n\nChanges in this build:\n• ci: isolate Coreless build products from obsolete source modules\n• build: retain the existing shader toolchain dependency versions\n• build: pin the published Metal runtime across Provenance consumers\n• build: compile the shader validation process driver only on macOS\n• Pin the verified shared handoff and cloud binaries in Provenance\n• fix: synchronize shader registry access across concurrent previews\n• build(deps): GamepadKit 0.4.0, PVLibrarySnapshot 1.1.0\n• fix: propagate shader encode failures to callers and validators\n• Use PVLibrarySnapshot handoff wire types in Provenance\n• refactor: use the shared Metal renderer in Provenance and shader tools\n• refactor: use the shared GamepadKit keyboard layouts\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790755482,
+          "size": 790837339,
           "minOSVersion": "17.0"
         }
       ],
@@ -22104,6 +22120,28 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796278651",
+          "buildVersion": "1796278651",
+          "date": "2026-12-03",
+          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
+          "size": 111207378,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796275184",
+          "buildVersion": "1796275184",
+          "date": "2026-12-03",
+          "localizedDescription": "iFly 1.0.0 (build 1796275184) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796275184/iFly-1.0.0-1796275184.ipa",
+          "size": 111207092,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796111260",
           "buildVersion": "1796111260",
@@ -23624,11 +23662,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1063",
-          "date": "2026-12-02T07:54:39.243Z",
+          "buildVersion": "1087",
+          "date": "2026-12-03T13:23:24.627Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1063.ipa",
-          "size": 145906026,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1087.ipa",
+          "size": 146139734,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
@@ -23636,7 +23674,7 @@
         {
           "version": "1.0.0-beta9-ios",
           "buildVersion": "1.0.0-beta9-ios",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "localizedDescription": "iCube 1.0.0-beta9-ios Beta 9 for iOS",
           "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta9/iCube.ipa",
           "size": 82799373,
@@ -23648,7 +23686,7 @@
         {
           "version": "1.0.0-beta8-ios",
           "buildVersion": "1.0.0-beta8-ios",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "localizedDescription": "iCube 1.0.0-beta8-ios Beta 8 for iOS",
           "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta8/iCube.ipa",
           "size": 82893911,
@@ -23660,7 +23698,7 @@
         {
           "version": "1.0.0-beta7-ios",
           "buildVersion": "1.0.0-beta7-ios",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "localizedDescription": "iCube 1.0.0-beta7-ios Beta 7 for iOS",
           "downloadURL": "https://icube-emu.com/builds-versioned/1.0.0/iOS-Beta7/iCube.ipa",
           "size": 82893502,
