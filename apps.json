@@ -9859,6 +9859,38 @@
       }
     },
     {
+      "name": "PUSH",
+      "type": 1,
+      "bundleID": "com.ADPTVLTD.push",
+      "bundleIdentifier": "com.ADPTVLTD.push",
+      "version": "4.3.4",
+      "versionDate": "2026-12-06",
+      "fullDate": "20261206080635",
+      "size": 88173126,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
+    },
+    {
+      "name": "Wallpapers",
+      "type": 1,
+      "bundleID": "com.apalonapps.wallpaperspys",
+      "bundleIdentifier": "com.apalonapps.wallpaperspys",
+      "version": "2.8.5",
+      "versionDate": "2026-12-06",
+      "fullDate": "20261206053914",
+      "size": 48054344,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png"
+    },
+    {
       "name": "BoxBox",
       "type": 1,
       "bundleID": "club.boxbox.widgets-ios",
@@ -10561,22 +10593,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png"
-    },
-    {
-      "name": "PUSH",
-      "type": 1,
-      "bundleID": "com.ADPTVLTD.push",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "version": "4.3.3",
-      "versionDate": "2026-12-04",
-      "fullDate": "20261204050244",
-      "size": 87859627,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
     },
     {
       "name": "LINECamera",
@@ -11873,22 +11889,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png"
-    },
-    {
-      "name": "Wallpapers",
-      "type": 1,
-      "bundleID": "com.apalonapps.wallpaperspys",
-      "bundleIdentifier": "com.apalonapps.wallpaperspys",
-      "version": "2.8.4",
-      "versionDate": "2026-11-26",
-      "fullDate": "20261126223723",
-      "size": 47648406,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Wallpapers_2.8.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Wallpapers_2.8.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png"
     },
     {
       "name": "Cleanup",
@@ -22115,12 +22115,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11512",
-          "marketingVersion": "3.4.0-alpha.20261203.1746359",
-          "date": "2026-12-03",
-          "localizedDescription": "Alpha build 1746359 · 2026-12-03\n\nChanges in this build:\n• test: isolate concurrent import queue submissions (#3955)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11513",
+          "marketingVersion": "3.4.0-alpha.20261206.4b986f9",
+          "date": "2026-12-06",
+          "localizedDescription": "Alpha build 4b986f9 · 2026-12-06\n\nChanges in this build:\n• update dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790090535,
+          "size": 790168543,
           "minOSVersion": "17.0"
         }
       ],
