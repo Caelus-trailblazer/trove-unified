@@ -9859,6 +9859,86 @@
       }
     },
     {
+      "name": "CuteWeather",
+      "type": 1,
+      "bundleID": "at.stefanstangl.CuteWeather",
+      "bundleIdentifier": "at.stefanstangl.CuteWeather",
+      "version": "6.0.1",
+      "versionDate": "2026-12-07",
+      "fullDate": "20261207030044",
+      "size": 785621431,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png"
+    },
+    {
+      "name": "Clarity",
+      "type": 1,
+      "bundleID": "com.moodtools.thoughtdiary",
+      "bundleIdentifier": "com.moodtools.thoughtdiary",
+      "version": "5.5.29",
+      "versionDate": "2026-12-06",
+      "fullDate": "20261206224715",
+      "size": 173585816,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Clarity_5.5.29_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Clarity_5.5.29_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png"
+    },
+    {
+      "name": "iScreen",
+      "type": 1,
+      "bundleID": "com.zerone.hidesktop",
+      "bundleIdentifier": "com.zerone.hidesktop",
+      "version": "5.1.40",
+      "versionDate": "2026-12-06",
+      "fullDate": "20261206223526",
+      "size": 367072211,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/iScreen_5.1.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/iScreen_5.1.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png"
+    },
+    {
+      "name": "Overdrop",
+      "type": 1,
+      "bundleID": "com.weather.overdrop",
+      "bundleIdentifier": "com.weather.overdrop",
+      "version": "2.5.0",
+      "versionDate": "2026-12-06",
+      "fullDate": "20261206222848",
+      "size": 237656422,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png"
+    },
+    {
+      "name": "NeoServer",
+      "type": 1,
+      "bundleID": "com.neo.NeoMan",
+      "bundleIdentifier": "com.neo.NeoMan",
+      "version": "9.0.1",
+      "versionDate": "2026-12-06",
+      "fullDate": "20261206203640",
+      "size": 34926252,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NeoServer_9.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NeoServer_9.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png"
+    },
+    {
       "name": "BoxBox",
       "type": 1,
       "bundleID": "club.boxbox.widgets-ios",
@@ -9971,22 +10051,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png"
     },
     {
-      "name": "Overdrop",
-      "type": 1,
-      "bundleID": "com.weather.overdrop",
-      "bundleIdentifier": "com.weather.overdrop",
-      "version": "2.4.0",
-      "versionDate": "2026-12-06",
-      "fullDate": "20261206010426",
-      "size": 232721505,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png"
-    },
-    {
       "name": "Action",
       "type": 1,
       "bundleID": "com.future.kapi",
@@ -10017,22 +10081,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.madarsoft.fitness.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.madarsoft.fitness.png"
-    },
-    {
-      "name": "CuteWeather",
-      "type": 1,
-      "bundleID": "at.stefanstangl.CuteWeather",
-      "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "version": "6.0",
-      "versionDate": "2026-12-05",
-      "fullDate": "20261205174457",
-      "size": 785613211,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CuteWeather_6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CuteWeather_6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png"
     },
     {
       "name": "Documents",
@@ -12419,22 +12467,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hubx.imagination.png"
     },
     {
-      "name": "iScreen",
-      "type": 1,
-      "bundleID": "com.zerone.hidesktop",
-      "bundleIdentifier": "com.zerone.hidesktop",
-      "version": "5.1.35",
-      "versionDate": "2026-11-19",
-      "fullDate": "20261119122529",
-      "size": 356370347,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/iScreen_5.1.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/iScreen_5.1.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png"
-    },
-    {
       "name": "Threads",
       "type": 1,
       "bundleID": "com.burbn.barcelona",
@@ -12993,22 +13025,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png"
-    },
-    {
-      "name": "NeoServer",
-      "type": 1,
-      "bundleID": "com.neo.NeoMan",
-      "bundleIdentifier": "com.neo.NeoMan",
-      "version": "9.0.0",
-      "versionDate": "2026-11-06",
-      "fullDate": "20261106041450",
-      "size": 27519825,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/NeoServer_9.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/NeoServer_9.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png"
     },
     {
       "name": "KineMaster",
@@ -13681,22 +13697,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.fastdevsproject.altervista.Device-Monitor.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.fastdevsproject.altervista.Device-Monitor.png"
-    },
-    {
-      "name": "Clarity",
-      "type": 1,
-      "bundleID": "com.moodtools.thoughtdiary",
-      "bundleIdentifier": "com.moodtools.thoughtdiary",
-      "version": "5.5.28",
-      "versionDate": "2026-10-21",
-      "fullDate": "20261021172013",
-      "size": 177689003,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Clarity_5.5.28_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Clarity_5.5.28_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png"
     },
     {
       "name": "Facelab",
@@ -22115,12 +22115,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11514",
-          "marketingVersion": "3.4.0-alpha.20261206.70554d9",
+          "buildVersion": "11525",
+          "marketingVersion": "3.4.0-alpha.20261206.4bb3f95",
           "date": "2026-12-06",
-          "localizedDescription": "Alpha build 70554d9 · 2026-12-06\n\nChanges in this build:\n• improve claude rules\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 4bb3f95 · 2026-12-06\n\nChanges in this build:\n• [Agent] build: link prebuilt CrabEmu, Bliss and 4DO engines (#3961)\n• [Agent] fix(sentry): drop emulator-host MetricKit disk-write exceptions (ICUBE-BC) (#3962)\n• [Agent] build(deps): update shared packages (#3963)\n• [Agent] fix: route stray logging through PVLogging (#3959)\n• refactor(skins): name the semantic inputs once and rewrap long comments\n• fix(skins): redraw console switches after a core action\n• fix(skins): draw the 7800 difficulty switches where the core has them\n• feat(skins): wire std.consoleSwitches on Atari 2600, 7800 and 5200\n• [Agent] fix: embed PVWidgets frameworks so the widget extension loads (#3957)\n• [Agent] build(deps): update shared packages (#3958)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 790188480,
+          "size": 790342258,
           "minOSVersion": "17.0"
         }
       ],
@@ -22168,6 +22168,17 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796546314",
+          "buildVersion": "1796546314",
+          "date": "2026-12-06",
+          "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
+          "size": 111294545,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796278651",
           "buildVersion": "1796278651",
@@ -23710,11 +23721,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1113",
-          "date": "2026-12-06T10:29:40.396Z",
+          "buildVersion": "1125",
+          "date": "2026-12-06T17:24:14.490Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1113.ipa",
-          "size": 146157404,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa",
+          "size": 146180532,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
