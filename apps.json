@@ -9859,6 +9859,102 @@
       }
     },
     {
+      "name": "simpleweather",
+      "type": 1,
+      "bundleID": "com.andyworks.weather",
+      "bundleIdentifier": "com.andyworks.weather",
+      "version": "3.55",
+      "versionDate": "2026-12-08",
+      "fullDate": "20261208050421",
+      "size": 235865033,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/simpleweather_3.55_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/simpleweather_3.55_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.weather.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.weather.png"
+    },
+    {
+      "name": "TORVPN",
+      "type": 1,
+      "bundleID": "com.youssef.developer.Full-Browser",
+      "bundleIdentifier": "com.youssef.developer.Full-Browser",
+      "version": "12.9",
+      "versionDate": "2026-12-08",
+      "fullDate": "20261208030114",
+      "size": 177859782,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/TORVPN_12.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/TORVPN_12.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.youssef.developer.Full-Browser.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.youssef.developer.Full-Browser.png"
+    },
+    {
+      "name": "Notability",
+      "type": 1,
+      "bundleID": "com.gingerlabs.Notability",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "version": "16.16",
+      "versionDate": "2026-12-08",
+      "fullDate": "20261208030056",
+      "size": 308831650,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Notability_16.16_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Notability_16.16_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png"
+    },
+    {
+      "name": "MafiaIIPORTbyfree",
+      "type": 1,
+      "bundleID": "com.dedsec.mafia2",
+      "bundleIdentifier": "com.dedsec.mafia2",
+      "version": "1.2.16",
+      "versionDate": "2026-12-08",
+      "fullDate": "20261208030053",
+      "size": 49692808,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/MafiaIIPORTbyfree_1.2.16_Unlocked_All_Functions_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/MafiaIIPORTbyfree_1.2.16_Unlocked_All_Functions_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Unlocked All Functions",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dedsec.mafia2.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dedsec.mafia2.png"
+    },
+    {
+      "name": "LEMOFM",
+      "type": 1,
+      "bundleID": "com.LEMO.LemoFM",
+      "bundleIdentifier": "com.LEMO.LemoFM",
+      "version": "2.7.0",
+      "versionDate": "2026-12-08",
+      "fullDate": "20261208015817",
+      "size": 103670765,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/LEMOFM_2.7.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/LEMOFM_2.7.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png"
+    },
+    {
+      "name": "Camera",
+      "type": 1,
+      "bundleID": "com.andyworks.camera",
+      "bundleIdentifier": "com.andyworks.camera",
+      "version": "1.65",
+      "versionDate": "2026-12-08",
+      "fullDate": "20261208012101",
+      "size": 185517679,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Camera_1.65_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Camera_1.65_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png"
+    },
+    {
       "name": "SleepCycle",
       "type": 1,
       "bundleID": "com.lexwarelabs.goodmorning",
@@ -10483,22 +10579,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png"
     },
     {
-      "name": "LEMOFM",
-      "type": 1,
-      "bundleID": "com.LEMO.LemoFM",
-      "bundleIdentifier": "com.LEMO.LemoFM",
-      "version": "2.6.0",
-      "versionDate": "2026-12-05",
-      "fullDate": "20261205080133",
-      "size": 116452107,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/LEMOFM_2.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/LEMOFM_2.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png"
-    },
-    {
       "name": "Hevy",
       "type": 1,
       "bundleID": "com.hevyapp.hevy",
@@ -10931,22 +11011,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.labbet.labbet.png"
     },
     {
-      "name": "TORVPN",
-      "type": 1,
-      "bundleID": "com.youssef.developer.Full-Browser",
-      "bundleIdentifier": "com.youssef.developer.Full-Browser",
-      "version": "12.8",
-      "versionDate": "2026-12-04",
-      "fullDate": "20261204052543",
-      "size": 177856362,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/TORVPN_12.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/TORVPN_12.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.youssef.developer.Full-Browser.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.youssef.developer.Full-Browser.png"
-    },
-    {
       "name": "SimplyPiano",
       "type": 1,
       "bundleID": "com.joytunes.asla",
@@ -11009,22 +11073,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png"
-    },
-    {
-      "name": "Notability",
-      "type": 1,
-      "bundleID": "com.gingerlabs.Notability",
-      "bundleIdentifier": "com.gingerlabs.Notability",
-      "version": "16.15.1",
-      "versionDate": "2026-12-04",
-      "fullDate": "20261204051007",
-      "size": 309351723,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Notability_16.15.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Notability_16.15.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png"
     },
     {
       "name": "Luminar",
@@ -12675,22 +12723,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png"
     },
     {
-      "name": "Camera",
-      "type": 1,
-      "bundleID": "com.andyworks.camera",
-      "bundleIdentifier": "com.andyworks.camera",
-      "version": "1.64",
-      "versionDate": "2026-11-18",
-      "fullDate": "20261118031714",
-      "size": 185313014,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Camera_1.64_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Camera_1.64_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png"
-    },
-    {
       "name": "SoundLab",
       "type": 1,
       "bundleID": "com.castpeer.audioroom.ios",
@@ -13265,22 +13297,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PhotoEditor.PhotoCollage.inCollage.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PhotoEditor.PhotoCollage.inCollage.png"
-    },
-    {
-      "name": "simpleweather",
-      "type": 1,
-      "bundleID": "com.andyworks.weather",
-      "bundleIdentifier": "com.andyworks.weather",
-      "version": "3.54",
-      "versionDate": "2026-10-28",
-      "fullDate": "20261028224255",
-      "size": 233532572,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/simpleweather_3.54_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/simpleweather_3.54_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.weather.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.weather.png"
     },
     {
       "name": "TONfilters",
@@ -22115,12 +22131,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11566",
-          "marketingVersion": "3.4.0-alpha.20261207.33a99e3",
-          "date": "2026-12-07",
-          "localizedDescription": "Alpha build 33a99e3 · 2026-12-07\n\nChanges in this build:\n• fix: fall back to plain disk capacity for nearby copies\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11571",
+          "marketingVersion": "3.4.0-alpha.20261208.20ec0b5",
+          "date": "2026-12-08",
+          "localizedDescription": "Alpha build 20ec0b5 · 2026-12-08\n\nChanges in this build:\n• fix: point dead core license links at files that exist (#3989)\n• build(deps): emulator-content-server 0.1.9\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 793504398,
+          "size": 793468530,
           "minOSVersion": "17.0"
         }
       ],
@@ -22168,6 +22184,39 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796678731",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796641541",
+          "buildVersion": "1796641541",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
+          "size": 111335381,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796640729",
+          "buildVersion": "1796640729",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
+          "size": 111333914,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796632990",
           "buildVersion": "1796632990",
@@ -23776,11 +23825,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1189",
-          "date": "2026-12-07T14:30:36.044Z",
+          "buildVersion": "1228",
+          "date": "2026-12-08T05:49:17.461Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1189.ipa",
-          "size": 146343595,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
+          "size": 146554554,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
