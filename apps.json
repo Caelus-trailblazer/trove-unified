@@ -9859,6 +9859,54 @@
       }
     },
     {
+      "name": "Shapeyard",
+      "type": 1,
+      "bundleID": "app.chudo",
+      "bundleIdentifier": "app.chudo",
+      "version": "5.35.4",
+      "versionDate": "2026-12-09",
+      "fullDate": "20261209053747",
+      "size": 134301185,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png"
+    },
+    {
+      "name": "",
+      "type": 1,
+      "bundleID": "tech.miidii.MDBlank",
+      "bundleIdentifier": "tech.miidii.MDBlank",
+      "version": "4.4.4",
+      "versionDate": "2026-12-09",
+      "fullDate": "20261209052101",
+      "size": 229700153,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/_4.4.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/_4.4.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDBlank.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDBlank.png"
+    },
+    {
+      "name": "RunGo",
+      "type": 1,
+      "bundleID": "com.leapingcoyote.rungo",
+      "bundleIdentifier": "com.leapingcoyote.rungo",
+      "version": "7.5",
+      "versionDate": "2026-12-09",
+      "fullDate": "20261209051407",
+      "size": 56438329,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RunGo_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png"
+    },
+    {
       "name": "RiseSleep",
       "type": 1,
       "bundleID": "com.risesci.nyx",
@@ -10033,22 +10081,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png"
-    },
-    {
-      "name": "",
-      "type": 1,
-      "bundleID": "com.madarsoft.fitness",
-      "bundleIdentifier": "com.madarsoft.fitness",
-      "version": "23.3",
-      "versionDate": "2026-12-08",
-      "fullDate": "20261208142829",
-      "size": 259349724,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/_23.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/_23.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.madarsoft.fitness.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.madarsoft.fitness.png"
     },
     {
       "name": "Stemz",
@@ -11153,22 +11185,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png"
-    },
-    {
-      "name": "Shapeyard",
-      "type": 1,
-      "bundleID": "app.chudo",
-      "bundleIdentifier": "app.chudo",
-      "version": "5.35.2",
-      "versionDate": "2026-12-04",
-      "fullDate": "20261204053320",
-      "size": 98881547,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Shapeyard_5.35.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Shapeyard_5.35.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png"
     },
     {
       "name": "Labbet",
@@ -13089,22 +13105,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.sampler-app.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.sampler-app.png"
-    },
-    {
-      "name": "RunGo",
-      "type": 1,
-      "bundleID": "com.leapingcoyote.rungo",
-      "bundleIdentifier": "com.leapingcoyote.rungo",
-      "version": "7.4.2",
-      "versionDate": "2026-11-06",
-      "fullDate": "20261106045618",
-      "size": 54805792,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/RunGo_7.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/RunGo_7.4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png"
     },
     {
       "name": "KineMaster",
@@ -22185,6 +22185,28 @@
       ],
       "versions": [
         {
+          "version": "1.0.0+1796752269",
+          "buildVersion": "1796752269",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+          "size": 111349465,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796705802",
+          "buildVersion": "1796705802",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796705802) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796705802/iFly-1.0.0-1796705802.ipa",
+          "size": 111339236,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
           "version": "1.0.0+1796678731",
           "buildVersion": "1796678731",
           "date": "2026-12-07",
@@ -23825,11 +23847,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1228",
-          "date": "2026-12-08T05:49:17.461Z",
+          "buildVersion": "1230",
+          "date": "2026-12-09T04:21:46.684Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
-          "size": 146554554,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1230.ipa",
+          "size": 146554623,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
