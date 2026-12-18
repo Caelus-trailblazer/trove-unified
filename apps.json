@@ -9877,6 +9877,86 @@
       }
     },
     {
+      "name": "Shapeyard",
+      "type": 1,
+      "bundleID": "app.chudo",
+      "bundleIdentifier": "app.chudo",
+      "version": "5.35.9",
+      "versionDate": "2026-12-18",
+      "fullDate": "20261218160207",
+      "size": 160822021,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Shapeyard_5.35.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Shapeyard_5.35.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png"
+    },
+    {
+      "name": "PUSH",
+      "type": 1,
+      "bundleID": "com.ADPTVLTD.push",
+      "bundleIdentifier": "com.ADPTVLTD.push",
+      "version": "4.4.1",
+      "versionDate": "2026-12-18",
+      "fullDate": "20261218155428",
+      "size": 92413866,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/PUSH_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/PUSH_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
+    },
+    {
+      "name": "Luminar",
+      "type": 1,
+      "bundleID": "com.skylum.luminaripad",
+      "bundleIdentifier": "com.skylum.luminaripad",
+      "version": "5.0.1",
+      "versionDate": "2026-12-18",
+      "fullDate": "20261218145201",
+      "size": 210710302,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Luminar_5.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Luminar_5.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png"
+    },
+    {
+      "name": "Cleanup",
+      "type": 1,
+      "bundleID": "com.codeway.cleanerplus",
+      "bundleIdentifier": "com.codeway.cleanerplus",
+      "version": "6.30.0",
+      "versionDate": "2026-12-18",
+      "fullDate": "20261218125946",
+      "size": 77531491,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png"
+    },
+    {
+      "name": "StressWatch",
+      "type": 1,
+      "bundleID": "com.ideation.Stress",
+      "bundleIdentifier": "com.ideation.Stress",
+      "version": "3.4.12",
+      "versionDate": "2026-12-18",
+      "fullDate": "20261218124832",
+      "size": 371996643,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/StressWatch_3.4.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/StressWatch_3.4.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png"
+    },
+    {
       "name": "UnifiedDictionary",
       "type": 1,
       "bundleID": "com.bravolol.bravoLang.chineseDictionary",
@@ -10533,22 +10613,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.lrmobilephone.png"
     },
     {
-      "name": "Luminar",
-      "type": 1,
-      "bundleID": "com.skylum.luminaripad",
-      "bundleIdentifier": "com.skylum.luminaripad",
-      "version": "5.0",
-      "versionDate": "2026-12-17",
-      "fullDate": "20261217034905",
-      "size": 210707442,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Luminar_5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Luminar_5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png"
-    },
-    {
       "name": "SnoreLab",
       "type": 1,
       "bundleID": "com.revivasoftworks.Snore-Lab",
@@ -10725,22 +10789,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png"
     },
     {
-      "name": "Shapeyard",
-      "type": 1,
-      "bundleID": "app.chudo",
-      "bundleIdentifier": "app.chudo",
-      "version": "5.35.8",
-      "versionDate": "2026-12-16",
-      "fullDate": "20261216185832",
-      "size": 152812847,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Shapeyard_5.35.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Shapeyard_5.35.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png"
-    },
-    {
       "name": "Wallpapers",
       "type": 1,
       "bundleID": "com.apalonapps.wallpaperspys",
@@ -10915,22 +10963,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.gentler.activity.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.gentler.activity.png"
-    },
-    {
-      "name": "Cleanup",
-      "type": 1,
-      "bundleID": "com.codeway.cleanerplus",
-      "bundleIdentifier": "com.codeway.cleanerplus",
-      "version": "6.29.0",
-      "versionDate": "2026-12-16",
-      "fullDate": "20261216141755",
-      "size": 77384688,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png"
     },
     {
       "name": "SimplyGuitar",
@@ -11589,22 +11621,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png"
     },
     {
-      "name": "StressWatch",
-      "type": 1,
-      "bundleID": "com.ideation.Stress",
-      "bundleIdentifier": "com.ideation.Stress",
-      "version": "3.4.11",
-      "versionDate": "2026-12-14",
-      "fullDate": "20261214084100",
-      "size": 371350193,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/StressWatch_3.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/StressWatch_3.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png"
-    },
-    {
       "name": "CollaNote",
       "type": 1,
       "bundleID": "net.quochuywdm.collanote496",
@@ -12163,22 +12179,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png"
-    },
-    {
-      "name": "PUSH",
-      "type": 1,
-      "bundleID": "com.ADPTVLTD.push",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "version": "4.4.0",
-      "versionDate": "2026-12-10",
-      "fullDate": "20261210124546",
-      "size": 90400100,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PUSH_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PUSH_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
     },
     {
       "name": "Scanner",
@@ -22213,12 +22213,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11673",
-          "marketingVersion": "3.4.0-alpha.20261217.7434f3a",
-          "date": "2026-12-17",
-          "localizedDescription": "Alpha build 7434f3a · 2026-12-17\n\nChanges in this build:\n• [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n• docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11682",
+          "marketingVersion": "3.4.0-alpha.20261218.a6edee2",
+          "date": "2026-12-18",
+          "localizedDescription": "Alpha build a6edee2 · 2026-12-18\n\nChanges in this build:\n• feat(mac): menu-bar item, ask on first close, Open Recent (#4050)\n• chore(changelog): absorb 1 pending fragment(s) (#4053)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798042704,
+          "size": 798120722,
           "minOSVersion": "17.0"
         }
       ],
@@ -22266,6 +22266,50 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1797567068",
+          "buildVersion": "1797567068",
+          "date": "2026-12-18",
+          "localizedDescription": "iFly 1.0.0 (build 1797567068) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797567068/iFly-1.0.0-1797567068.ipa",
+          "size": 111260659,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1797564007",
+          "buildVersion": "1797564007",
+          "date": "2026-12-18",
+          "localizedDescription": "iFly 1.0.0 (build 1797564007) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797564007/iFly-1.0.0-1797564007.ipa",
+          "size": 111260637,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1797495084",
+          "buildVersion": "1797495084",
+          "date": "2026-12-17",
+          "localizedDescription": "iFly 1.0.0 (build 1797495084) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797495084/iFly-1.0.0-1797495084.ipa",
+          "size": 111260626,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1797491400",
+          "buildVersion": "1797491400",
+          "date": "2026-12-17",
+          "localizedDescription": "iFly 1.0.0 (build 1797491400) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797491400/iFly-1.0.0-1797491400.ipa",
+          "size": 111245900,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796967011",
           "buildVersion": "1796967011",
@@ -24006,11 +24050,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1332",
-          "date": "2026-12-17T08:20:09.591Z",
+          "buildVersion": "1368",
+          "date": "2026-12-18T06:23:57.105Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1332.ipa",
-          "size": 146120216,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1368.ipa",
+          "size": 146155370,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
