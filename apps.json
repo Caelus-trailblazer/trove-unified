@@ -6357,18 +6357,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.7",
+      "name": "Stremio-2.0.6",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+      "developerName": "Stremio-2.0.6 x CyPwn",
+      "version": "2.0.6",
+      "versionDate": "2026-07-23",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
       "tintColor": "FFC300",
-      "size": 79974891,
+      "size": 77175193,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
       ]
     },
     {
@@ -9676,12 +9676,20 @@
       "category": "utilities",
       "beta": false,
       "screenshotURLs": [],
-      "version": "2.1.9",
-      "versionDate": "2026-11-28",
-      "versionDescription": "• BuildBox updated to v2.1.9",
-      "size": 27614211,
-      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+      "version": "2.2.0",
+      "versionDate": "2026-12-18",
+      "versionDescription": "• BuildBox updated to v2.2.0",
+      "size": 28376493,
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
       "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-18",
+          "localizedDescription": "• BuildBox updated to v2.2.0",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "2.1.9",
           "date": "2026-11-28",
@@ -9875,6 +9883,38 @@
           "NSPhotoLibraryAddUsageDescription": "Layers saves your finished wallpaper to Photos so you can set it as your Home Screen wallpaper."
         }
       }
+    },
+    {
+      "name": "Hevy",
+      "type": 1,
+      "bundleID": "com.hevyapp.hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "version": "3.6.0",
+      "versionDate": "2026-12-19",
+      "fullDate": "20261219142425",
+      "size": 152367366,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Hevy_3.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Hevy_3.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
+    },
+    {
+      "name": "Slopes",
+      "type": 1,
+      "bundleID": "com.consumedbycode.slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "version": "2026.24",
+      "versionDate": "2026-12-19",
+      "fullDate": "20261219113109",
+      "size": 107713735,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Slopes_2026.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Slopes_2026.24_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
     },
     {
       "name": "Wallpapers",
@@ -11877,22 +11917,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shapr3d.shapr.png"
     },
     {
-      "name": "Slopes",
-      "type": 1,
-      "bundleID": "com.consumedbycode.slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "version": "2026.23",
-      "versionDate": "2026-12-13",
-      "fullDate": "20261213013724",
-      "size": 107709213,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Slopes_2026.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
-    },
-    {
       "name": "RunGo",
       "type": 1,
       "bundleID": "com.leapingcoyote.rungo",
@@ -12003,22 +12027,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png"
-    },
-    {
-      "name": "Hevy",
-      "type": 1,
-      "bundleID": "com.hevyapp.hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "version": "3.5.0",
-      "versionDate": "2026-12-11",
-      "fullDate": "20261211223226",
-      "size": 153104673,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Hevy_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
     },
     {
       "name": "Unfold",
@@ -22213,12 +22221,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11682",
-          "marketingVersion": "3.4.0-alpha.20261218.a6edee2",
-          "date": "2026-12-18",
-          "localizedDescription": "Alpha build a6edee2 · 2026-12-18\n\nChanges in this build:\n• feat(mac): menu-bar item, ask on first close, Open Recent (#4050)\n• chore(changelog): absorb 1 pending fragment(s) (#4053)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11692",
+          "marketingVersion": "3.4.0-alpha.20261219.4c56e2f",
+          "date": "2026-12-19",
+          "localizedDescription": "Alpha build 4c56e2f · 2026-12-19\n\nChanges in this build:\n• bump dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798120722,
+          "size": 798273687,
           "minOSVersion": "17.0"
         }
       ],
@@ -22266,6 +22274,17 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1797634388",
+          "buildVersion": "1797634388",
+          "date": "2026-12-18",
+          "localizedDescription": "iFly 1.0.0 (build 1797634388) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
+          "size": 111298945,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1797624023",
           "buildVersion": "1797624023",
@@ -24083,11 +24102,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1387",
-          "date": "2026-12-19T02:58:39.225Z",
+          "buildVersion": "1443",
+          "date": "2026-12-19T11:10:06.354Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1387.ipa",
-          "size": 146161915,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1443.ipa",
+          "size": 146193262,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
