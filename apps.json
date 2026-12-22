@@ -9885,6 +9885,70 @@
       }
     },
     {
+      "name": "superagent",
+      "type": 1,
+      "bundleID": "com.agent.super.extension.safari",
+      "bundleIdentifier": "com.agent.super.extension.safari",
+      "version": "4.7.13",
+      "versionDate": "2026-12-22",
+      "fullDate": "20261222093638",
+      "size": 33457726,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/superagent_4.7.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/superagent_4.7.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png"
+    },
+    {
+      "name": "LINECamera",
+      "type": 1,
+      "bundleID": "jp.naver.linecamera",
+      "bundleIdentifier": "jp.naver.linecamera",
+      "version": "18.7.5",
+      "versionDate": "2026-12-22",
+      "fullDate": "20261222075339",
+      "size": 206039901,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/LINECamera_18.7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/LINECamera_18.7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png"
+    },
+    {
+      "name": "Lyfta",
+      "type": 1,
+      "bundleID": "com.lyftaios",
+      "bundleIdentifier": "com.lyftaios",
+      "version": "1.178",
+      "versionDate": "2026-12-22",
+      "fullDate": "20261222062621",
+      "size": 90496603,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Lyfta_1.178_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png"
+    },
+    {
+      "name": "Hevy",
+      "type": 1,
+      "bundleID": "com.hevyapp.hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "version": "3.6.1",
+      "versionDate": "2026-12-22",
+      "fullDate": "20261222060411",
+      "size": 152800460,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Hevy_3.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Hevy_3.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
+    },
+    {
       "name": "Mercury",
       "type": 1,
       "bundleID": "com.tripleglazedstudios.Weather",
@@ -10493,22 +10557,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lexwarelabs.goodmorning.png"
     },
     {
-      "name": "superagent",
-      "type": 1,
-      "bundleID": "com.agent.super.extension.safari",
-      "bundleIdentifier": "com.agent.super.extension.safari",
-      "version": "4.7.12",
-      "versionDate": "2026-12-20",
-      "fullDate": "20261220141402",
-      "size": 32977410,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/superagent_4.7.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/superagent_4.7.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png"
-    },
-    {
       "name": "AdobeExpress",
       "type": 1,
       "bundleID": "com.adobe.post",
@@ -10539,22 +10587,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png"
-    },
-    {
-      "name": "Hevy",
-      "type": 1,
-      "bundleID": "com.hevyapp.hevy",
-      "bundleIdentifier": "com.hevyapp.hevy",
-      "version": "3.6.0",
-      "versionDate": "2026-12-19",
-      "fullDate": "20261219142425",
-      "size": 152367366,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Hevy_3.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Hevy_3.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
     },
     {
       "name": "Slopes",
@@ -10619,22 +10651,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/boomer.Smart-Video.png"
-    },
-    {
-      "name": "Lyfta",
-      "type": 1,
-      "bundleID": "com.lyftaios",
-      "bundleIdentifier": "com.lyftaios",
-      "version": "1.177",
-      "versionDate": "2026-12-19",
-      "fullDate": "20261219063429",
-      "size": 90131788,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Lyfta_1.177_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/Lyfta_1.177_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png"
     },
     {
       "name": "SoundLab",
@@ -12827,22 +12843,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png"
-    },
-    {
-      "name": "LINECamera",
-      "type": 1,
-      "bundleID": "jp.naver.linecamera",
-      "bundleIdentifier": "jp.naver.linecamera",
-      "version": "18.7.1",
-      "versionDate": "2026-12-04",
-      "fullDate": "20261204050236",
-      "size": 193392686,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/LINECamera_18.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/LINECamera_18.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png"
     },
     {
       "name": "Foodie",
@@ -22276,12 +22276,23 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1570",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-22T03:13:22Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1570.ipa",
+          "size": 146540155,
+          "localizedDescription": "iCube nightly #1570 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1560",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-21T23:36:48Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1560.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1560/Non-Jailbroken.ipa",
           "size": 146540117,
           "localizedDescription": "iCube nightly #1560 · unsigned iOS build"
         },
