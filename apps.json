@@ -6357,18 +6357,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.7",
+      "name": "Stremio-2.0.6",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+      "developerName": "Stremio-2.0.6 x CyPwn",
+      "version": "2.0.6",
+      "versionDate": "2026-07-23",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
       "tintColor": "FFC300",
-      "size": 79974891,
+      "size": 77175193,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
       ]
     },
     {
@@ -9885,6 +9885,54 @@
       }
     },
     {
+      "name": "Fitia",
+      "type": 1,
+      "bundleID": "com.ulisesolave.Fitia",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "version": "25.5.2",
+      "versionDate": "2026-12-24",
+      "fullDate": "20261224220841",
+      "size": 124592093,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Fitia_25.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Fitia_25.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png"
+    },
+    {
+      "name": "Koloro",
+      "type": 1,
+      "bundleID": "org.skydomain.foodcamera",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "version": "4.6.1",
+      "versionDate": "2026-12-24",
+      "fullDate": "20261224210135",
+      "size": 104826105,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png"
+    },
+    {
+      "name": "Slopes",
+      "type": 1,
+      "bundleID": "com.consumedbycode.slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "version": "2026.26",
+      "versionDate": "2026-12-24",
+      "fullDate": "20261224182805",
+      "size": 102872950,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
+    },
+    {
       "name": "Drafts",
       "type": 1,
       "bundleID": "com.agiletortoise.Drafts5",
@@ -10251,22 +10299,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png"
-    },
-    {
-      "name": "Slopes",
-      "type": 1,
-      "bundleID": "com.consumedbycode.slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "version": "2026.25",
-      "versionDate": "2026-12-23",
-      "fullDate": "20261223040250",
-      "size": 102829481,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Slopes_2026.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Slopes_2026.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
     },
     {
       "name": "Caliber",
@@ -11341,22 +11373,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png"
     },
     {
-      "name": "Koloro",
-      "type": 1,
-      "bundleID": "org.skydomain.foodcamera",
-      "bundleIdentifier": "org.skydomain.foodcamera",
-      "version": "4.6.0",
-      "versionDate": "2026-12-18",
-      "fullDate": "20261218021828",
-      "size": 104722944,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png"
-    },
-    {
       "name": "CoinID",
       "type": 1,
       "bundleID": "com.aiby.wtcoin",
@@ -11403,22 +11419,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png"
-    },
-    {
-      "name": "Fitia",
-      "type": 1,
-      "bundleID": "com.ulisesolave.Fitia",
-      "bundleIdentifier": "com.ulisesolave.Fitia",
-      "version": "25.5",
-      "versionDate": "2026-12-17",
-      "fullDate": "20261217231854",
-      "size": 124003891,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png"
     },
     {
       "name": "FilmicPro",
@@ -22221,12 +22221,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11787",
-          "marketingVersion": "3.4.0-alpha.20261224.b92a07f",
+          "buildVersion": "11798",
+          "marketingVersion": "3.4.0-alpha.20261224.fb93145",
           "date": "2026-12-24",
-          "localizedDescription": "Alpha build b92a07f · 2026-12-24\n\nChanges in this build:\n• [Agent] fix(input): isolate iOS library header focus updates (#4134)\n• [Agent] feat(input): navigate the iOS library header and customize controller shortcuts (#4133)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build fb93145 · 2026-12-24\n\nChanges in this build:\n• fix: bind migrated Xcode products and align mGBA with the patching deployment floor\n• fix: resolve shared packages in the three standalone cores and preserve PVUI timeout evidence\n• fix: prevent cached source modules shadowing binary packages in bridge tests\n• refactor: share archive formats and achievement utilities and fix manual package validation\n• refactor: consume five shared utility XCFrameworks across Provenance and core packages\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 826626764,
+          "size": 827447590,
           "minOSVersion": "17.0"
         }
       ],
@@ -24554,12 +24554,23 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1656",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-24T20:17:50Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1656.ipa",
+          "size": 146765568,
+          "localizedDescription": "iCube nightly #1656 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1654",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-24T12:02:29Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1654.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1654/Non-Jailbroken.ipa",
           "size": 146765987,
           "localizedDescription": "iCube nightly #1654 · unsigned iOS build"
         },
