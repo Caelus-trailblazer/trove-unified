@@ -6357,18 +6357,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.6",
+      "name": "Stremio-2.0.7",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.6 x CyPwn",
-      "version": "2.0.6",
-      "versionDate": "2026-07-23",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
+      "developerName": "Stremio-2.0.7 x CyPwn",
+      "version": "2.0.7",
+      "versionDate": "2026-08-28",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
       "tintColor": "FFC300",
-      "size": 77175193,
+      "size": 79974891,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
       ]
     },
     {
