@@ -9676,12 +9676,20 @@
       "category": "utilities",
       "beta": false,
       "screenshotURLs": [],
-      "version": "2.2.0",
-      "versionDate": "2026-12-18",
-      "versionDescription": "• BuildBox updated to v2.2.0",
-      "size": 28376493,
-      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+      "version": "2.2.1",
+      "versionDate": "2026-12-25",
+      "versionDescription": "• BuildBox updated to v2.2.1",
+      "size": 29566630,
+      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
       "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-25",
+          "localizedDescription": "• BuildBox updated to v2.2.1",
+          "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
+          "size": 29566630,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "2.2.0",
           "date": "2026-12-18",
@@ -9883,6 +9891,22 @@
           "NSPhotoLibraryAddUsageDescription": "Layers saves your finished wallpaper to Photos so you can set it as your Home Screen wallpaper."
         }
       }
+    },
+    {
+      "name": "Uplens",
+      "type": 1,
+      "bundleID": "app.uplens",
+      "bundleIdentifier": "app.uplens",
+      "version": "4.5.2",
+      "versionDate": "2026-12-25",
+      "fullDate": "20261225215948",
+      "size": 179615533,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png"
     },
     {
       "name": "SimplyDraw",
@@ -12395,22 +12419,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png"
-    },
-    {
-      "name": "Uplens",
-      "type": 1,
-      "bundleID": "app.uplens",
-      "bundleIdentifier": "app.uplens",
-      "version": "4.5.1",
-      "versionDate": "2026-12-12",
-      "fullDate": "20261212230557",
-      "size": 179510135,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png"
     },
     {
       "name": "VideoLite",
@@ -22276,6 +22284,18 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798213257",
+          "buildVersion": "1798213257",
+          "date": "2026-12-25",
+          "localizedDescription": "iFly 1.0.0 (build 1798213257) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798213257/iFly-1.0.0-1798213257.ipa",
+          "size": 111593803,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798191072",
           "buildVersion": "1798191072",
           "date": "2026-12-25",
@@ -27384,6 +27404,113 @@
       "downloadURL": "https://cdn.omnidev.org/dev_casp_i_Plist_Gen_1_0-xV.ipa",
       "localizedDescription": "iPlistGen is an app to generate iOS install plists so you can distribute your Xcode apps on the go. \nAll you have to do is fill out the fields and press generate then you can save it and use it without any hassle.\n\nStatus: ✅",
       "versionDate": "2024-10-31"
+    },
+    {
+      "name": "Play!",
+      "bundleIdentifier": "com.purei.play",
+      "developerName": "Purei",
+      "subtitle": "PS2 Emulator for iOS",
+      "version": "[7c544942]",
+      "versionDate": "2022-03-03",
+      "versionDescription": "see: https://github.com/jpd002/Play-/commits/master",
+      "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/7c544942/Play.ipa",
+      "localizedDescription": "Play! is a PS2 emulator for iOS",
+      "iconURL": "https://raw.githubusercontent.com/jpd002/Play-/master/icons/icon_base.png",
+      "tintColor": "FC2125",
+      "size": 857669,
+      "screenshotURLs": [
+        "https://purei.org/screenshots/i_000120.png",
+        "https://purei.org/screenshots/i_000087.png"
+      ]
+    },
+    {
+      "name": "Dolphin iOS",
+      "bundleIdentifier": "com.oatmealdome.dolphiniOS",
+      "developerName": "Oatmealdome",
+      "subtitle": "A Dolphin port for iOS",
+      "version": "3.1.1",
+      "versionDate": "2020-11-13",
+      "versionDescription": "See: https://dolphinios.oatmealdome.me/",
+      "downloadURL": "https://cdn.oatmealdome.me/dolphinios/ipa/DolphiniOS-NJB-Single-3.1.1-129.ipa",
+      "localizedDescription": "A Dolphin port for iOS, requires AltJIT / Jailbreak",
+      "iconURL": "https://w7.pngwing.com/pngs/949/112/png-transparent-gamecube-wii-dolphin-emulator-computer-icons-dolphin-blue-marine-mammal-mammal.png",
+      "tintColor": "4AA1F0",
+      "size": 23184304,
+      "screenshotURLs": [
+        "https://pbs.twimg.com/media/FKJF3ZgVgAQx0YV?format=jpg&name=4096x4096"
+      ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.osy86.UTM.SE",
+      "developerName": "osy86",
+      "subtitle": "Run virtual machines on iOS | Doesn't require AltJIT / Jailbreak",
+      "version": "3.1.5",
+      "versionDate": "2022-02-23",
+      "versionDescription": "Please visit https://getutm.app/install for more details.",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v3.1.5/UTM.SE.ipa",
+      "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.",
+      "iconURL": "https://getutm.app/assets/appicon.png",
+      "tintColor": "1E47D0",
+      "size": 124967347,
+      "screenshotURLs": [
+        "https://getutm.app/assets/videos/utmv2.mov",
+        "https://hakin9.org/wp-content/uploads/2020/04/screen-2.png",
+        "https://cydia.getutm.app/assets/com.utmapp.UTM/screenshot/screen2.png"
+      ]
+    },
+    {
+      "name": "Paperback iOS",
+      "bundleIdentifier": "paperback",
+      "developerName": "FaizanDurrani",
+      "subtitle": "An ad-free manga reader for iOS and iPadOS.",
+      "version": "v0.6.2-r1.0.0",
+      "versionDate": "2021-11-02",
+      "versionDescription": "Fixed for iOS 15 // Removed Patreon links",
+      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.6.2-r1.0.0/Paperback.ipa",
+      "localizedDescription": "An ad-free manga reader for iOS and iPadOS.",
+      "iconURL": "https://avatars.githubusercontent.com/u/64667922?s=200&v=4",
+      "tintColor": "101216",
+      "size": 857669,
+      "screenshotURLs": [
+        "https://i.imgur.com/3jjtLXP.jpeg"
+      ]
+    },
+    {
+      "name": "NineAnimator",
+      "bundleIdentifier": "NineAnimator",
+      "developerName": "uttiya10",
+      "subtitle": "A simple yet elegant way of waching anime on your favorite anime websites.",
+      "version": "v1.2.7-6",
+      "versionDate": "2021-11-02",
+      "versionDescription": "see: https://github.com/SuperMarcus/NineAnimator/releases",
+      "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+      "localizedDescription": "A simple yet elegant way of waching anime on your favorite anime websites. NineAnimator is a free and open source anime watching app for iOS and macOS. GPLv3 Licensed.",
+      "iconURL": "https://styles.redditmedia.com/t5_125atg/styles/communityIcon_wusql1my8z031.png",
+      "tintColor": "101216",
+      "size": 857669,
+      "screenshotURLs": [
+        "https://github.com/SuperMarcus/NineAnimator/blob/master/Misc/Media/Demo/Dark/watch_next.dark.png?raw=true",
+        "https://github.com/SuperMarcus/NineAnimator/blob/master/Misc/Media/Demo/Dark/recents_ipad.dark.png?raw=true"
+      ]
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "iTorrent",
+      "developerName": "XITRIX",
+      "subtitle": "An ordinary torrent client for iOS with Files app support.",
+      "version": "v1.8.3",
+      "versionDate": "2021-11-02",
+      "versionDescription": "Patreon fix on iOS 14 // Libtorrent updated to 1.2.10",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8.3/iTorrent.ipa",
+      "localizedDescription": "An ordinary torrent client for iOS with Files app support.",
+      "iconURL": "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
+      "tintColor": "101216",
+      "size": 857669,
+      "screenshotURLs": [
+        "https://user-images.githubusercontent.com/9553519/80644526-7316cb80-8a72-11ea-95b5-e63531d81f35.png",
+        "https://user-images.githubusercontent.com/9553519/80646848-27feb780-8a76-11ea-8c91-f76d25c0b862.png"
+      ]
     },
     {
       "beta": false,
