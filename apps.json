@@ -9893,6 +9893,70 @@
       }
     },
     {
+      "name": "iScreen",
+      "type": 1,
+      "bundleID": "com.zerone.hidesktop",
+      "bundleIdentifier": "com.zerone.hidesktop",
+      "version": "5.1.51",
+      "versionDate": "2026-12-26",
+      "fullDate": "20261226172717",
+      "size": 373330572,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/iScreen_5.1.51_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/iScreen_5.1.51_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png"
+    },
+    {
+      "name": "ProCCD",
+      "type": 1,
+      "bundleID": "com.yengshine.proccd",
+      "bundleIdentifier": "com.yengshine.proccd",
+      "version": "7.5",
+      "versionDate": "2026-12-26",
+      "fullDate": "20261226140859",
+      "size": 314485075,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ProCCD_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ProCCD_7.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png"
+    },
+    {
+      "name": "Crsel",
+      "type": 1,
+      "bundleID": "com.frameoneapps.Crsel",
+      "bundleIdentifier": "com.frameoneapps.Crsel",
+      "version": "1.7.7",
+      "versionDate": "2026-12-26",
+      "fullDate": "20261226124146",
+      "size": 132250481,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png"
+    },
+    {
+      "name": "ShutEye",
+      "type": 1,
+      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
+      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+      "version": "3.6.9",
+      "versionDate": "2026-12-26",
+      "fullDate": "20261226104419",
+      "size": 685100103,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ShutEye_3.6.9_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ShutEye_3.6.9_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png"
+    },
+    {
       "name": "Stndrd",
       "type": 1,
       "bundleID": "uni.cbum",
@@ -10133,38 +10197,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agent.super.extension.safari.png"
     },
     {
-      "name": "Crsel",
-      "type": 1,
-      "bundleID": "com.frameoneapps.Crsel",
-      "bundleIdentifier": "com.frameoneapps.Crsel",
-      "version": "1.7.6",
-      "versionDate": "2026-12-24",
-      "fullDate": "20261224113908",
-      "size": 132242337,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Crsel_1.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Crsel_1.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png"
-    },
-    {
-      "name": "iScreen",
-      "type": 1,
-      "bundleID": "com.zerone.hidesktop",
-      "bundleIdentifier": "com.zerone.hidesktop",
-      "version": "5.1.50",
-      "versionDate": "2026-12-24",
-      "fullDate": "20261224093613",
-      "size": 373364621,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/iScreen_5.1.50_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/iScreen_5.1.50_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png"
-    },
-    {
       "name": "LEMOFM",
       "type": 1,
       "bundleID": "com.LEMO.LemoFM",
@@ -10179,22 +10211,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png"
-    },
-    {
-      "name": "ShutEye",
-      "type": 1,
-      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
-      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-      "version": "3.6.8",
-      "versionDate": "2026-12-24",
-      "fullDate": "20261224045521",
-      "size": 685108037,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/ShutEye_3.6.8_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/ShutEye_3.6.8_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png"
     },
     {
       "name": "RiseSleep",
@@ -11411,22 +11427,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png"
-    },
-    {
-      "name": "ProCCD",
-      "type": 1,
-      "bundleID": "com.yengshine.proccd",
-      "bundleIdentifier": "com.yengshine.proccd",
-      "version": "7.4",
-      "versionDate": "2026-12-18",
-      "fullDate": "20261218021833",
-      "size": 306437191,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/ProCCD_7.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/ProCCD_7.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png"
     },
     {
       "name": "CoinID",
@@ -22229,12 +22229,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11817",
-          "marketingVersion": "3.4.0-alpha.20261226.4846ac6",
+          "buildVersion": "11834",
+          "marketingVersion": "3.4.0-alpha.20261226.0044878",
           "date": "2026-12-26",
-          "localizedDescription": "Alpha build 4846ac6 · 2026-12-26\n\nChanges in this build:\n• cheats scripts updates\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 0044878 · 2026-12-26\n\nChanges in this build:\n• fix: keep selected RetroArch cores during archive filtering (#4172)\n• fix: restore PVUI’s exact content client pin for frozen archives (#4167)\n• build: pin SkinKit to the TV reflection rim fix (#4168)\n• docs: correct patch engine updates after package extraction (#4169)\n• update skin catalog\n• make generate-all\n• chore(changelog): absorb 2 pending fragment(s) (#4166)\n• build(make): sort help alphabetically, group generate/update targets\n• make update\n• update changelog.md and contributors.md\n• chore(changelog): absorb 1 pending fragment(s) (#4165)\n• fix: recover missing RetroArch cores and reject partial archives (#4162)\n• [Agent] feat(input): Wii Remote tilt sensitivity and invert (PVCoreSDK f72064c) (#4164)\n• [Agent] build(deps): update shared packages (#4163)\n• chore(changelog): absorb 1 pending fragment(s) (#4161)\n• update contributors\n• fix: map physical keys directly and refresh bezels while paused (#4160)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827671747,
+          "size": 827730413,
           "minOSVersion": "17.0"
         }
       ],
@@ -22282,6 +22282,42 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798275649",
+          "buildVersion": "1798275649",
+          "date": "2026-12-26",
+          "localizedDescription": "iFly 1.0.0 (build 1798275649) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798275649/iFly-1.0.0-1798275649.ipa",
+          "size": 111652734,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798269532",
+          "buildVersion": "1798269532",
+          "date": "2026-12-26",
+          "localizedDescription": "iFly 1.0.0 (build 1798269532) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798269532/iFly-1.0.0-1798269532.ipa",
+          "size": 111622574,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798265532",
+          "buildVersion": "1798265532",
+          "date": "2026-12-26",
+          "localizedDescription": "iFly 1.0.0 (build 1798265532) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798265532/iFly-1.0.0-1798265532.ipa",
+          "size": 111593032,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0",
           "marketingVersion": "1.0.0+1798213257",
@@ -24646,12 +24682,67 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1693",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T11:16:43Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1693.ipa",
+          "size": 145911994,
+          "localizedDescription": "iCube nightly #1693 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1691",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T10:12:21Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1691/Non-Jailbroken.ipa",
+          "size": 145911993,
+          "localizedDescription": "iCube nightly #1691 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1687",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T07:39:03Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1687/Non-Jailbroken.ipa",
+          "size": 145881298,
+          "localizedDescription": "iCube nightly #1687 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1684",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T06:56:31Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1684/Non-Jailbroken.ipa",
+          "size": 145851559,
+          "localizedDescription": "iCube nightly #1684 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1682",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T06:31:07Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1682/Non-Jailbroken.ipa",
+          "size": 145849199,
+          "localizedDescription": "iCube nightly #1682 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1673",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-26T03:14:30Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1673.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1673/Non-Jailbroken.ipa",
           "size": 145849589,
           "localizedDescription": "iCube nightly #1673 · unsigned iOS build"
         },
@@ -24925,7 +25016,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-22T07:41:53Z",
+          "date": "2026-12-22T07:42:01Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1576/Non-Jailbroken.ipa",
           "size": 146570543,
           "localizedDescription": "iCube nightly #1576 · unsigned iOS build"
@@ -24936,7 +25027,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-22T03:13:22Z",
+          "date": "2026-12-22T03:13:31Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1570/Non-Jailbroken.ipa",
           "size": 146540155,
           "localizedDescription": "iCube nightly #1570 · unsigned iOS build"
@@ -24947,7 +25038,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-21T23:36:48Z",
+          "date": "2026-12-21T23:36:56Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1560/Non-Jailbroken.ipa",
           "size": 146540117,
           "localizedDescription": "iCube nightly #1560 · unsigned iOS build"
@@ -24958,7 +25049,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-21T04:13:22Z",
+          "date": "2026-12-21T04:13:31Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1551/Non-Jailbroken.ipa",
           "size": 146460189,
           "localizedDescription": "iCube nightly #1551 · unsigned iOS build"
@@ -24969,7 +25060,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-21T03:45:49Z",
+          "date": "2026-12-21T03:45:55Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1550/Non-Jailbroken.ipa",
           "size": 146450952,
           "localizedDescription": "iCube nightly #1550 · unsigned iOS build"
