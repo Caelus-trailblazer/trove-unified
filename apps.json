@@ -9893,6 +9893,38 @@
       }
     },
     {
+      "name": "Stndrd",
+      "type": 1,
+      "bundleID": "uni.cbum",
+      "bundleIdentifier": "uni.cbum",
+      "version": "4.2.1",
+      "versionDate": "2026-12-26",
+      "fullDate": "20261226072142",
+      "size": 101288974,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Stndrd_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Stndrd_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png"
+    },
+    {
+      "name": "Overdrop",
+      "type": 1,
+      "bundleID": "com.weather.overdrop",
+      "bundleIdentifier": "com.weather.overdrop",
+      "version": "2.6.3",
+      "versionDate": "2026-12-26",
+      "fullDate": "20261226040854",
+      "size": 238772003,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Overdrop_2.6.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Overdrop_2.6.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png"
+    },
+    {
       "name": "Uplens",
       "type": 1,
       "bundleID": "app.uplens",
@@ -10725,22 +10757,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png"
     },
     {
-      "name": "Stndrd",
-      "type": 1,
-      "bundleID": "uni.cbum",
-      "bundleIdentifier": "uni.cbum",
-      "version": "4.2.0",
-      "versionDate": "2026-12-21",
-      "fullDate": "20261221162159",
-      "size": 100302879,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Stndrd_4.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Stndrd_4.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png"
-    },
-    {
       "name": "PREQUEL",
       "type": 1,
       "bundleID": "com.aiarlabs.prequel",
@@ -11443,22 +11459,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png"
-    },
-    {
-      "name": "Overdrop",
-      "type": 1,
-      "bundleID": "com.weather.overdrop",
-      "bundleIdentifier": "com.weather.overdrop",
-      "version": "2.6.0",
-      "versionDate": "2026-12-18",
-      "fullDate": "20261218015406",
-      "size": 237709804,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png"
     },
     {
       "name": "FilmicPro",
@@ -22229,12 +22229,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11798",
-          "marketingVersion": "3.4.0-alpha.20261224.fb93145",
-          "date": "2026-12-24",
-          "localizedDescription": "Alpha build fb93145 · 2026-12-24\n\nChanges in this build:\n• fix: bind migrated Xcode products and align mGBA with the patching deployment floor\n• fix: resolve shared packages in the three standalone cores and preserve PVUI timeout evidence\n• fix: prevent cached source modules shadowing binary packages in bridge tests\n• refactor: share archive formats and achievement utilities and fix manual package validation\n• refactor: consume five shared utility XCFrameworks across Provenance and core packages\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11817",
+          "marketingVersion": "3.4.0-alpha.20261226.4846ac6",
+          "date": "2026-12-26",
+          "localizedDescription": "Alpha build 4846ac6 · 2026-12-26\n\nChanges in this build:\n• cheats scripts updates\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827447590,
+          "size": 827671747,
           "minOSVersion": "17.0"
         }
       ],
@@ -24646,12 +24646,23 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1673",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-26T03:14:30Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1673.ipa",
+          "size": 145849589,
+          "localizedDescription": "iCube nightly #1673 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1671",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-25T09:46:33Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1671/Non-Jailbroken.ipa",
           "size": 145848648,
           "localizedDescription": "iCube nightly #1671 · unsigned iOS build"
         },
@@ -24969,7 +24980,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-21T03:18:31Z",
+          "date": "2026-12-21T03:18:37Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1549/Non-Jailbroken.ipa",
           "size": 146450977,
           "localizedDescription": "iCube nightly #1549 · unsigned iOS build"
