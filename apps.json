@@ -6357,18 +6357,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.7",
+      "name": "Stremio-2.0.6",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+      "developerName": "Stremio-2.0.6 x CyPwn",
+      "version": "2.0.6",
+      "versionDate": "2026-07-23",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
       "tintColor": "FFC300",
-      "size": 79974891,
+      "size": 77175193,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
       ]
     },
     {
@@ -9676,12 +9676,20 @@
       "category": "utilities",
       "beta": false,
       "screenshotURLs": [],
-      "version": "2.2.1",
-      "versionDate": "2026-12-25",
-      "versionDescription": "• BuildBox updated to v2.2.1",
-      "size": 29566630,
-      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
+      "version": "2.3.0",
+      "versionDate": "2026-12-26",
+      "versionDescription": "• BuildBox updated to v2.3.0",
+      "size": 29946650,
+      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-26",
+          "localizedDescription": "• BuildBox updated to v2.3.0",
+          "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
+          "size": 29946650,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "2.2.1",
           "date": "2026-12-25",
@@ -9891,6 +9899,54 @@
           "NSPhotoLibraryAddUsageDescription": "Layers saves your finished wallpaper to Photos so you can set it as your Home Screen wallpaper."
         }
       }
+    },
+    {
+      "name": "JSCodePad",
+      "type": 1,
+      "bundleID": "com.markodevcic.js-code-pad",
+      "bundleIdentifier": "com.markodevcic.js-code-pad",
+      "version": "1.12.0",
+      "versionDate": "2026-12-27",
+      "fullDate": "20261227070322",
+      "size": 64776240,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/JSCodePad_1.12.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/JSCodePad_1.12.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png"
+    },
+    {
+      "name": "LookUp",
+      "type": 1,
+      "bundleID": "in.muditbhargava.LookUp",
+      "bundleIdentifier": "in.muditbhargava.LookUp",
+      "version": "13.1.2",
+      "versionDate": "2026-12-27",
+      "fullDate": "20261227035050",
+      "size": 140718897,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/LookUp_13.1.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/LookUp_13.1.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png"
+    },
+    {
+      "name": "Halide",
+      "type": 1,
+      "bundleID": "com.chromanoir.Zeit",
+      "bundleIdentifier": "com.chromanoir.Zeit",
+      "version": "3.5.2",
+      "versionDate": "2026-12-27",
+      "fullDate": "20261227032913",
+      "size": 62470773,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Halide_3.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Halide_3.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png"
     },
     {
       "name": "ScannerPro",
@@ -11093,22 +11149,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png"
     },
     {
-      "name": "Halide",
-      "type": 1,
-      "bundleID": "com.chromanoir.Zeit",
-      "bundleIdentifier": "com.chromanoir.Zeit",
-      "version": "3.5.1",
-      "versionDate": "2026-12-20",
-      "fullDate": "20261220225627",
-      "size": 62597103,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/Halide_3.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/Halide_3.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png"
-    },
-    {
       "name": "Facetune",
       "type": 1,
       "bundleID": "com.lightricks.Facetune2",
@@ -11459,22 +11499,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiby.wtcoin.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiby.wtcoin.png"
-    },
-    {
-      "name": "JSCodePad",
-      "type": 1,
-      "bundleID": "com.markodevcic.js-code-pad",
-      "bundleIdentifier": "com.markodevcic.js-code-pad",
-      "version": "1.11.5",
-      "versionDate": "2026-12-18",
-      "fullDate": "20261218020612",
-      "size": 59779204,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/JSCodePad_1.11.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/JSCodePad_1.11.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png"
     },
     {
       "name": "FilmicPro",
@@ -13507,22 +13531,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tapinfinity.HdjcXcode7.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tapinfinity.HdjcXcode7.png"
-    },
-    {
-      "name": "LookUp",
-      "type": 1,
-      "bundleID": "in.muditbhargava.LookUp",
-      "bundleIdentifier": "in.muditbhargava.LookUp",
-      "version": "13.1.1",
-      "versionDate": "2026-11-15",
-      "fullDate": "20261115033300",
-      "size": 140713444,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/LookUp_13.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/LookUp_13.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png"
     },
     {
       "name": "VEEDLite",
