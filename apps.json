@@ -6357,18 +6357,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.6",
+      "name": "Stremio-2.0.7",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.6 x CyPwn",
-      "version": "2.0.6",
-      "versionDate": "2026-07-23",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
+      "developerName": "Stremio-2.0.7 x CyPwn",
+      "version": "2.0.7",
+      "versionDate": "2026-08-28",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
       "tintColor": "FFC300",
-      "size": 77175193,
+      "size": 79974891,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
       ]
     },
     {
@@ -9901,6 +9901,134 @@
       }
     },
     {
+      "name": "ThePiano",
+      "type": 2,
+      "bundleID": "com.impalastudios.pianofree",
+      "bundleIdentifier": "com.impalastudios.pianofree",
+      "version": "2.27.6",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229191247",
+      "size": 115176034,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/ThePiano_2.27.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/ThePiano_2.27.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png"
+    },
+    {
+      "name": "WaterAir",
+      "type": 1,
+      "bundleID": "co.airapps.waterreminder",
+      "bundleIdentifier": "co.airapps.waterreminder",
+      "version": "2026.12.4",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229155503",
+      "size": 75859069,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/WaterAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/WaterAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png"
+    },
+    {
+      "name": "Origami",
+      "type": 1,
+      "bundleID": "com.oribot.origami",
+      "bundleIdentifier": "com.oribot.origami",
+      "version": "5.8",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229151840",
+      "size": 221508958,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Origami_5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Origami_5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png"
+    },
+    {
+      "name": "DictionaryAir",
+      "type": 1,
+      "bundleID": "co.airapps.dictionary",
+      "bundleIdentifier": "co.airapps.dictionary",
+      "version": "2026.12.4",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229151145",
+      "size": 75953966,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/DictionaryAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/DictionaryAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png"
+    },
+    {
+      "name": "Tachimanga",
+      "type": 1,
+      "bundleID": "com.mangacrush.ios",
+      "bundleIdentifier": "com.mangacrush.ios",
+      "version": "5.7",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229124428",
+      "size": 138883066,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Tachimanga_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Tachimanga_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png"
+    },
+    {
+      "name": "",
+      "type": 1,
+      "bundleID": "com.intsig.CamScannerLite",
+      "bundleIdentifier": "com.intsig.CamScannerLite",
+      "version": "7.32.5",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229122715",
+      "size": 225477289,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/_7.32.5_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/_7.32.5_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with VIP",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png"
+    },
+    {
+      "name": "SimplyDraw",
+      "type": 1,
+      "bundleID": "com.joytunes.Draw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "version": "1.36.0",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229113500",
+      "size": 105107884,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/SimplyDraw_1.36.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/SimplyDraw_1.36.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png"
+    },
+    {
+      "name": "PUSH",
+      "type": 1,
+      "bundleID": "com.ADPTVLTD.push",
+      "bundleIdentifier": "com.ADPTVLTD.push",
+      "version": "4.5.1",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229111742",
+      "size": 88748901,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/PUSH_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/PUSH_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
+    },
+    {
       "name": "Habits",
       "type": 1,
       "bundleID": "com.dreamer.Habits",
@@ -10285,22 +10413,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png"
     },
     {
-      "name": "SimplyDraw",
-      "type": 1,
-      "bundleID": "com.joytunes.Draw",
-      "bundleIdentifier": "com.joytunes.Draw",
-      "version": "1.35.0",
-      "versionDate": "2026-12-25",
-      "fullDate": "20261225142754",
-      "size": 104958107,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png"
-    },
-    {
       "name": "DtdSounds",
       "type": 1,
       "bundleID": "com.dtd.aroundu",
@@ -10507,54 +10619,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png"
-    },
-    {
-      "name": "PUSH",
-      "type": 1,
-      "bundleID": "com.ADPTVLTD.push",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "version": "4.5.0",
-      "versionDate": "2026-12-23",
-      "fullDate": "20261223191234",
-      "size": 88749378,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
-    },
-    {
-      "name": "WaterAir",
-      "type": 1,
-      "bundleID": "co.airapps.waterreminder",
-      "bundleIdentifier": "co.airapps.waterreminder",
-      "version": "2026.12.3",
-      "versionDate": "2026-12-23",
-      "fullDate": "20261223173439",
-      "size": 70526052,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/WaterAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/WaterAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.waterreminder.png"
-    },
-    {
-      "name": "DictionaryAir",
-      "type": 1,
-      "bundleID": "co.airapps.dictionary",
-      "bundleIdentifier": "co.airapps.dictionary",
-      "version": "2026.12.3",
-      "versionDate": "2026-12-23",
-      "fullDate": "20261223170749",
-      "size": 70610700,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/DictionaryAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/DictionaryAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png"
     },
     {
       "name": "PDFExpert",
@@ -11197,22 +11261,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png"
     },
     {
-      "name": "",
-      "type": 1,
-      "bundleID": "com.intsig.CamScannerLite",
-      "bundleIdentifier": "com.intsig.CamScannerLite",
-      "version": "7.32.0",
-      "versionDate": "2026-12-21",
-      "fullDate": "20261221091819",
-      "size": 225311301,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/_7.32.0_VIP_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/_7.32.0_VIP_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with VIP",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png"
-    },
-    {
       "name": "wpsoffice",
       "type": 1,
       "bundleID": "com.kingsoft.office.g.wpsoffice",
@@ -11227,22 +11275,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png"
-    },
-    {
-      "name": "ThePiano",
-      "type": 2,
-      "bundleID": "com.impalastudios.pianofree",
-      "bundleIdentifier": "com.impalastudios.pianofree",
-      "version": "2.27.5",
-      "versionDate": "2026-12-21",
-      "fullDate": "20261221054322",
-      "size": 114881782,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ThePiano_2.27.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ThePiano_2.27.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png"
     },
     {
       "name": "HappyScale",
@@ -12381,22 +12413,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dajiu.stay.pro.png"
     },
     {
-      "name": "Tachimanga",
-      "type": 1,
-      "bundleID": "com.mangacrush.ios",
-      "bundleIdentifier": "com.mangacrush.ios",
-      "version": "5.6",
-      "versionDate": "2026-12-14",
-      "fullDate": "20261214060115",
-      "size": 136112161,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Tachimanga_5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Tachimanga_5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png"
-    },
-    {
       "name": "Busuu",
       "type": 1,
       "bundleID": "com.busuu.english.app",
@@ -12619,22 +12635,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png"
-    },
-    {
-      "name": "Origami",
-      "type": 1,
-      "bundleID": "com.oribot.origami",
-      "bundleIdentifier": "com.oribot.origami",
-      "version": "5.7",
-      "versionDate": "2026-12-10",
-      "fullDate": "20261210155720",
-      "size": 220392740,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Origami_5.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Origami_5.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png"
     },
     {
       "name": "HabitKit",
@@ -22237,12 +22237,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11843",
-          "marketingVersion": "3.4.0-alpha.20261228.d8e0c92",
-          "date": "2026-12-28",
-          "localizedDescription": "Alpha build d8e0c92 · 2026-12-28\n\nChanges in this build:\n• [Agent] build(cores): update core engines (#4178)\n• [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\n• [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots (#4177)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "buildVersion": "11874",
+          "marketingVersion": "3.4.0-alpha.20261229.d6d5009",
+          "date": "2026-12-29",
+          "localizedDescription": "Alpha build d6d5009 · 2026-12-29\n\nChanges in this build:\n• feat: play GBA and Atari 7800 on Mac with shared Realm and CloudKit saves (#4210)\n• feat: adopt SkinKit 2.0 library navigation and themed controls via PVUI (#4211)\n• [Agent] fix: align shipping PVLibraryKit revision with PVUI (#4209)\n• feat: open shared Realm games with artwork and resume from five save slots on Mac (#4207)\n• feat: browse local ROM libraries and quick-save games on native macOS (#4205)\n• build: use the twelve-option native Dolphin core on iOS and tvOS (#4206)\n• fix: keep AppKit game commands in sync with the emulator session (#4204)\n• build: adopt the ten-option Dolphin core on iOS and tvOS (#4203)\n• fix: align Mac cartridge types with Provenance and Quick Look (#4202)\n• [Agent] build(cores): update core engines (#4201)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 827945921,
+          "size": 828059883,
           "minOSVersion": "17.0"
         }
       ],
@@ -22290,6 +22290,42 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798543892",
+          "buildVersion": "1798543892",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798543892) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798543892/iFly-1.0.0-1798543892.ipa",
+          "size": 111694797,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798539053",
+          "buildVersion": "1798539053",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798539053) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798539053/iFly-1.0.0-1798539053.ipa",
+          "size": 111672608,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798537837",
+          "buildVersion": "1798537837",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798537837) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798537837/iFly-1.0.0-1798537837.ipa",
+          "size": 111657490,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0",
           "marketingVersion": "1.0.0+1798449789",
@@ -24702,12 +24738,78 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1768",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T13:18:10Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1768.ipa",
+          "size": 146055168,
+          "localizedDescription": "iCube nightly #1768 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1761",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T09:02:50Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1761/Non-Jailbroken.ipa",
+          "size": 145951420,
+          "localizedDescription": "iCube nightly #1761 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1752",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T08:35:48Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1752/Non-Jailbroken.ipa",
+          "size": 145950349,
+          "localizedDescription": "iCube nightly #1752 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1744",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T04:03:13Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1744/Non-Jailbroken.ipa",
+          "size": 145958395,
+          "localizedDescription": "iCube nightly #1744 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1743",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T02:29:11Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1743/Non-Jailbroken.ipa",
+          "size": 145956949,
+          "localizedDescription": "iCube nightly #1743 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1741",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T01:19:05Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1741/Non-Jailbroken.ipa",
+          "size": 145958398,
+          "localizedDescription": "iCube nightly #1741 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1739",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-29T00:45:03Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1739.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1739/Non-Jailbroken.ipa",
           "size": 145952909,
           "localizedDescription": "iCube nightly #1739 · unsigned iOS build"
         },
@@ -24970,7 +25072,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-24T06:13:49Z",
+          "date": "2026-12-24T06:14:09Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1633/Non-Jailbroken.ipa",
           "size": 146734453,
           "localizedDescription": "iCube nightly #1633 · unsigned iOS build"
@@ -24981,7 +25083,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-24T04:24:04Z",
+          "date": "2026-12-24T04:24:13Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1627/Non-Jailbroken.ipa",
           "size": 146726272,
           "localizedDescription": "iCube nightly #1627 · unsigned iOS build"
@@ -24992,7 +25094,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-24T01:04:00Z",
+          "date": "2026-12-24T01:04:07Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1624/Non-Jailbroken.ipa",
           "size": 146728226,
           "localizedDescription": "iCube nightly #1624 · unsigned iOS build"
@@ -25003,7 +25105,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-24T00:09:28Z",
+          "date": "2026-12-24T00:09:44Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1623/Non-Jailbroken.ipa",
           "size": 146728957,
           "localizedDescription": "iCube nightly #1623 · unsigned iOS build"
@@ -25014,7 +25116,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-23T21:53:07Z",
+          "date": "2026-12-23T21:53:25Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1620/Non-Jailbroken.ipa",
           "size": 146730642,
           "localizedDescription": "iCube nightly #1620 · unsigned iOS build"
@@ -25025,7 +25127,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-23T13:35:15Z",
+          "date": "2026-12-23T13:36:05Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1613/Non-Jailbroken.ipa",
           "size": 146678007,
           "localizedDescription": "iCube nightly #1613 · unsigned iOS build"
@@ -25733,72 +25835,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1186/Non-Jailbroken.ipa",
           "size": 146129991,
           "localizedDescription": "iCube nightly #1186 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1178",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-07T11:27:08Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1178/Non-Jailbroken.ipa",
-          "size": 146130007,
-          "localizedDescription": "iCube nightly #1178 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1163",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-07T09:40:47Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1163/Non-Jailbroken.ipa",
-          "size": 146200035,
-          "localizedDescription": "iCube nightly #1163 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1159",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-07T09:00:30Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1159/Non-Jailbroken.ipa",
-          "size": 146200045,
-          "localizedDescription": "iCube nightly #1159 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1142",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-07T07:41:54Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1142/Non-Jailbroken.ipa",
-          "size": 146180544,
-          "localizedDescription": "iCube nightly #1142 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "978",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-01T20:55:18Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-978/Non-Jailbroken.ipa",
-          "size": 145232622,
-          "localizedDescription": "iCube nightly #978 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "976",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-01T17:59:55Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-976/Non-Jailbroken.ipa",
-          "size": 145232627,
-          "localizedDescription": "iCube nightly #976 · unsigned iOS build"
         }
       ]
     },
