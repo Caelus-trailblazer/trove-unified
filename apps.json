@@ -6357,18 +6357,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.7",
+      "name": "Stremio-2.0.6",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+      "developerName": "Stremio-2.0.6 x CyPwn",
+      "version": "2.0.6",
+      "versionDate": "2026-07-23",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
       "tintColor": "FFC300",
-      "size": 79974891,
+      "size": 77175193,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
       ]
     },
     {
@@ -9901,6 +9901,150 @@
       }
     },
     {
+      "name": "ShutEye",
+      "type": 1,
+      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
+      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+      "version": "3.7.0",
+      "versionDate": "2026-12-30",
+      "fullDate": "20261230005334",
+      "size": 685165884,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png"
+    },
+    {
+      "name": "Habits",
+      "type": 1,
+      "bundleID": "com.dreamer.Habits",
+      "bundleIdentifier": "com.dreamer.Habits",
+      "version": "3.41",
+      "versionDate": "2026-12-30",
+      "fullDate": "20261230005311",
+      "size": 252767449,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png"
+    },
+    {
+      "name": "Boostcamp",
+      "type": 1,
+      "bundleID": "com.bpmhealth.boostfitness",
+      "bundleIdentifier": "com.bpmhealth.boostfitness",
+      "version": "275",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229235619",
+      "size": 102881134,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Boostcamp_275_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Boostcamp_275_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png"
+    },
+    {
+      "name": "OfflineMusic",
+      "type": 1,
+      "bundleID": "com.offlinemusic",
+      "bundleIdentifier": "com.offlinemusic",
+      "version": "4.0.4",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229235000",
+      "size": 51928472,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/OfflineMusic_4.0.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/OfflineMusic_4.0.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png"
+    },
+    {
+      "name": "QrCode",
+      "type": 1,
+      "bundleID": "com.internet-rocks.codescanner",
+      "bundleIdentifier": "com.internet-rocks.codescanner",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229232802",
+      "size": 65287180,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/QrCode_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/QrCode_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png"
+    },
+    {
+      "name": "Slopes",
+      "type": 1,
+      "bundleID": "com.consumedbycode.slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "version": "2026.27",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229220502",
+      "size": 102932809,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Slopes_2026.27_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Slopes_2026.27_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
+    },
+    {
+      "name": "RiseSleep",
+      "type": 1,
+      "bundleID": "com.risesci.nyx",
+      "bundleIdentifier": "com.risesci.nyx",
+      "version": "0.1.666",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229220455",
+      "size": 141725762,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/RiseSleep_0.1.666_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/RiseSleep_0.1.666_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png"
+    },
+    {
+      "name": "Rest",
+      "type": 1,
+      "bundleID": "com.evolve.helm",
+      "bundleIdentifier": "com.evolve.helm",
+      "version": "3.215.0",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229220448",
+      "size": 135184031,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Rest_3.215.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Rest_3.215.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png"
+    },
+    {
+      "name": "NoFusion",
+      "type": 1,
+      "bundleID": "com.grey.swiftcamera",
+      "bundleIdentifier": "com.grey.swiftcamera",
+      "version": "2.5.64",
+      "versionDate": "2026-12-29",
+      "fullDate": "20261229201513",
+      "size": 119668189,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/NoFusion_2.5.64_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/NoFusion_2.5.64_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png"
+    },
+    {
       "name": "ThePiano",
       "type": 2,
       "bundleID": "com.impalastudios.pianofree",
@@ -10027,22 +10171,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
-    },
-    {
-      "name": "Habits",
-      "type": 1,
-      "bundleID": "com.dreamer.Habits",
-      "bundleIdentifier": "com.dreamer.Habits",
-      "version": "3.40",
-      "versionDate": "2026-12-29",
-      "fullDate": "20261229013456",
-      "size": 252767392,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png"
     },
     {
       "name": "FindAir",
@@ -10349,22 +10477,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png"
     },
     {
-      "name": "ShutEye",
-      "type": 1,
-      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
-      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-      "version": "3.6.9",
-      "versionDate": "2026-12-26",
-      "fullDate": "20261226104419",
-      "size": 685100103,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ShutEye_3.6.9_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ShutEye_3.6.9_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png"
-    },
-    {
       "name": "Stndrd",
       "type": 1,
       "bundleID": "uni.cbum",
@@ -10459,22 +10571,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png"
-    },
-    {
-      "name": "Slopes",
-      "type": 1,
-      "bundleID": "com.consumedbycode.slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "version": "2026.26",
-      "versionDate": "2026-12-24",
-      "fullDate": "20261224182805",
-      "size": 102872950,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
     },
     {
       "name": "Drafts",
@@ -10603,22 +10699,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png"
-    },
-    {
-      "name": "RiseSleep",
-      "type": 1,
-      "bundleID": "com.risesci.nyx",
-      "bundleIdentifier": "com.risesci.nyx",
-      "version": "0.1.665",
-      "versionDate": "2026-12-23",
-      "fullDate": "20261223212013",
-      "size": 141570037,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png"
     },
     {
       "name": "PDFExpert",
@@ -11645,22 +11725,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cinegenix.filmic.pro.png"
     },
     {
-      "name": "Boostcamp",
-      "type": 1,
-      "bundleID": "com.bpmhealth.boostfitness",
-      "bundleIdentifier": "com.bpmhealth.boostfitness",
-      "version": "273",
-      "versionDate": "2026-12-17",
-      "fullDate": "20261217221924",
-      "size": 103548344,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Boostcamp_273_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Boostcamp_273_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png"
-    },
-    {
       "name": "Blossom",
       "type": 1,
       "bundleID": "com.apalonapps.plants",
@@ -11995,22 +12059,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png"
-    },
-    {
-      "name": "QrCode",
-      "type": 1,
-      "bundleID": "com.internet-rocks.codescanner",
-      "bundleIdentifier": "com.internet-rocks.codescanner",
-      "version": "2026.12.1",
-      "versionDate": "2026-12-16",
-      "fullDate": "20261216164650",
-      "size": 63156379,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/QrCode_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/QrCode_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png"
     },
     {
       "name": "ColorPop",
@@ -12621,22 +12669,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png"
     },
     {
-      "name": "Rest",
-      "type": 1,
-      "bundleID": "com.evolve.helm",
-      "bundleIdentifier": "com.evolve.helm",
-      "version": "3.214.0",
-      "versionDate": "2026-12-10",
-      "fullDate": "20261210211525",
-      "size": 134747700,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Rest_3.214.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Rest_3.214.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png"
-    },
-    {
       "name": "HabitKit",
       "type": 1,
       "bundleID": "com.roehl.habitkit",
@@ -12875,22 +12907,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png"
-    },
-    {
-      "name": "NoFusion",
-      "type": 1,
-      "bundleID": "com.grey.swiftcamera",
-      "bundleIdentifier": "com.grey.swiftcamera",
-      "version": "2.5.63",
-      "versionDate": "2026-12-06",
-      "fullDate": "20261206153810",
-      "size": 118510731,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NoFusion_2.5.63_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NoFusion_2.5.63_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png"
     },
     {
       "name": "Documents",
@@ -13227,22 +13243,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png"
-    },
-    {
-      "name": "OfflineMusic",
-      "type": 1,
-      "bundleID": "com.offlinemusic",
-      "bundleIdentifier": "com.offlinemusic",
-      "version": "4.0.3",
-      "versionDate": "2026-11-30",
-      "fullDate": "20261130063330",
-      "size": 51582179,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/OfflineMusic_4.0.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/OfflineMusic_4.0.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png"
     },
     {
       "name": "Fonts",
@@ -22237,12 +22237,12 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11874",
-          "marketingVersion": "3.4.0-alpha.20261229.d6d5009",
+          "buildVersion": "11878",
+          "marketingVersion": "3.4.0-alpha.20261229.19db01d",
           "date": "2026-12-29",
-          "localizedDescription": "Alpha build d6d5009 · 2026-12-29\n\nChanges in this build:\n• feat: play GBA and Atari 7800 on Mac with shared Realm and CloudKit saves (#4210)\n• feat: adopt SkinKit 2.0 library navigation and themed controls via PVUI (#4211)\n• [Agent] fix: align shipping PVLibraryKit revision with PVUI (#4209)\n• feat: open shared Realm games with artwork and resume from five save slots on Mac (#4207)\n• feat: browse local ROM libraries and quick-save games on native macOS (#4205)\n• build: use the twelve-option native Dolphin core on iOS and tvOS (#4206)\n• fix: keep AppKit game commands in sync with the emulator session (#4204)\n• build: adopt the ten-option Dolphin core on iOS and tvOS (#4203)\n• fix: align Mac cartridge types with Provenance and Quick Look (#4202)\n• [Agent] build(cores): update core engines (#4201)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "localizedDescription": "Alpha build 19db01d · 2026-12-29\n\nChanges in this build:\n• build(cores): PVUI: e2ca3009 -> 8109b24a\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828059883,
+          "size": 828001059,
           "minOSVersion": "17.0"
         }
       ],
@@ -22290,6 +22290,18 @@
         "https://ifly-emu.com/screenshots/iphone/cheats.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798549284",
+          "buildVersion": "1798549284",
+          "date": "2026-12-29",
+          "localizedDescription": "iFly 1.0.0 (build 1798549284) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798549284/iFly-1.0.0-1798549284.ipa",
+          "size": 111803744,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0",
           "marketingVersion": "1.0.0+1798543892",
@@ -24738,12 +24750,23 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1770",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-29T20:33:54Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1770.ipa",
+          "size": 146054768,
+          "localizedDescription": "iCube nightly #1770 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1768",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-29T13:18:10Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1768.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1768/Non-Jailbroken.ipa",
           "size": 146055168,
           "localizedDescription": "iCube nightly #1768 · unsigned iOS build"
         },
@@ -25061,7 +25084,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-24T07:19:44Z",
+          "date": "2026-12-24T07:20:08Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1634/Non-Jailbroken.ipa",
           "size": 146735144,
           "localizedDescription": "iCube nightly #1634 · unsigned iOS build"
@@ -25824,17 +25847,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1189/Non-Jailbroken.ipa",
           "size": 146343595,
           "localizedDescription": "iCube nightly #1189 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1186",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-07T13:51:00Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1186/Non-Jailbroken.ipa",
-          "size": 146129991,
-          "localizedDescription": "iCube nightly #1186 · unsigned iOS build"
         }
       ]
     },
