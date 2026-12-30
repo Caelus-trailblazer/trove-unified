@@ -10,6 +10,15 @@
       "developerName": "Riley Testut",
       "versions": [
         {
+          "version": "2.3.5",
+          "date": "2026-12-30T12:00:00-06:00",
+          "localizedDescription": "• Fixed “account information was entered incorrectly” (-20970) error\n• Fixed “possible environment mismatch” (-29004) error\n\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_5.ipa",
+          "size": 40617650,
+          "sha256": "848fa936b2042ec8fc4eeef3f830fcbb6a2301b75f4edd4ffff9638939a4c020",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.3.4",
           "date": "2026-12-10T13:00:00-04:00",
           "localizedDescription": "• Fixed installing apps with Remote AltServer when installed via AltStore PAL (thanks @pamplemouche!)\n• Fixed repeated 2FA prompts when using Remote AltServer (thanks @sshane & @ehfreema!)\n• Fixed 2FA failing for Apple IDs with Advanced Data Protection enabled (thanks @Daan-25!)\n• Fixed additional 503 errors when sideloading and refreshing apps with AltServer\n• Fixed \"A Mac with macOS version 10.13 or later is required\" error when signing in",
@@ -197,6 +206,15 @@
       "developerName": "Riley Testut",
       "subtitle": "An alternative App Store for iOS.",
       "versions": [
+        {
+          "version": "2.3.5b",
+          "date": "2026-12-30T12:00:00-06:00",
+          "localizedDescription": "• Fixed “account information was entered incorrectly” (-20970) error\n• Fixed “possible environment mismatch” (-29004) error\n\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_5_b.ipa",
+          "size": 40617694,
+          "sha256": "85b482b8675a98e69241d957d019101c618838861677a277b22c74cedf3b9034",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.3.4b",
           "date": "2026-12-10T13:00:00-04:00",
@@ -9901,6 +9919,102 @@
       }
     },
     {
+      "name": "Camera",
+      "type": 1,
+      "bundleID": "com.andyworks.camera",
+      "bundleIdentifier": "com.andyworks.camera",
+      "version": "1.67",
+      "versionDate": "2026-12-31",
+      "fullDate": "20261231041938",
+      "size": 184585630,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/Camera_1.67_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/Camera_1.67_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png"
+    },
+    {
+      "name": "GrowMe",
+      "type": 1,
+      "bundleID": "com.book.summaries.reading",
+      "bundleIdentifier": "com.book.summaries.reading",
+      "version": "1.5.3",
+      "versionDate": "2026-12-31",
+      "fullDate": "20261231020656",
+      "size": 184750780,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/GrowMe_1.5.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/GrowMe_1.5.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png"
+    },
+    {
+      "name": "Calendars",
+      "type": 1,
+      "bundleID": "com.readdle.CalendarsLite",
+      "bundleIdentifier": "com.readdle.CalendarsLite",
+      "version": "5.41.8",
+      "versionDate": "2026-12-30",
+      "fullDate": "20261230222938",
+      "size": 291338369,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Calendars_5.41.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Calendars_5.41.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png"
+    },
+    {
+      "name": "Fonts",
+      "type": 1,
+      "bundleID": "fontskeyboard.fonts",
+      "bundleIdentifier": "fontskeyboard.fonts",
+      "version": "8.4.58",
+      "versionDate": "2026-12-30",
+      "fullDate": "20261230220238",
+      "size": 68677988,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Fonts_8.4.58_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Fonts_8.4.58_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/fontskeyboard.fonts.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/fontskeyboard.fonts.png"
+    },
+    {
+      "name": "Sofa",
+      "type": 1,
+      "bundleID": "com.astrio.Sofa",
+      "bundleIdentifier": "com.astrio.Sofa",
+      "version": "5.5.1",
+      "versionDate": "2026-12-30",
+      "fullDate": "20261230202037",
+      "size": 225484718,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Sofa_5.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Sofa_5.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png"
+    },
+    {
+      "name": "ScannerAir",
+      "type": 1,
+      "bundleID": "co.airapps.scannerapp",
+      "bundleIdentifier": "co.airapps.scannerapp",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-30",
+      "fullDate": "20261230195335",
+      "size": 150986515,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ScannerAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ScannerAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png"
+    },
+    {
       "name": "Crsel",
       "type": 1,
       "bundleID": "com.frameoneapps.Crsel",
@@ -10845,22 +10959,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.caliberfitness.app.png"
     },
     {
-      "name": "Camera",
-      "type": 1,
-      "bundleID": "com.andyworks.camera",
-      "bundleIdentifier": "com.andyworks.camera",
-      "version": "1.66",
-      "versionDate": "2026-12-23",
-      "fullDate": "20261223034503",
-      "size": 184558202,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Camera_1.66_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Camera_1.66_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.camera.png"
-    },
-    {
       "name": "Enki",
       "type": 1,
       "bundleID": "PHCXZHD53T.com.enki.insights",
@@ -11517,22 +11615,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wiheads.paste.png"
     },
     {
-      "name": "GrowMe",
-      "type": 1,
-      "bundleID": "com.book.summaries.reading",
-      "bundleIdentifier": "com.book.summaries.reading",
-      "version": "1.5.2",
-      "versionDate": "2026-12-19",
-      "fullDate": "20261219025814",
-      "size": 184145558,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/GrowMe_1.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/GrowMe_1.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png"
-    },
-    {
       "name": "Timer",
       "type": 1,
       "bundleID": "com.andyworks.timer",
@@ -12045,22 +12127,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.macpaw.iosgemini.png"
     },
     {
-      "name": "ScannerAir",
-      "type": 1,
-      "bundleID": "co.airapps.scannerapp",
-      "bundleIdentifier": "co.airapps.scannerapp",
-      "version": "2026.12.1",
-      "versionDate": "2026-12-16",
-      "fullDate": "20261216181120",
-      "size": 148254063,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/ScannerAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/ScannerAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.scannerapp.png"
-    },
-    {
       "name": "ColorPop",
       "type": 1,
       "bundleID": "com.mwm.procolor",
@@ -12139,22 +12205,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aichatbot.assistant.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aichatbot.assistant.png"
-    },
-    {
-      "name": "Calendars",
-      "type": 1,
-      "bundleID": "com.readdle.CalendarsLite",
-      "bundleIdentifier": "com.readdle.CalendarsLite",
-      "version": "5.41.7",
-      "versionDate": "2026-12-16",
-      "fullDate": "20261216051310",
-      "size": 290624753,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Calendars_5.41.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Calendars_5.41.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png"
     },
     {
       "name": "Sleepzy",
@@ -12925,22 +12975,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.ReaddleDocsIPad.png"
     },
     {
-      "name": "Sofa",
-      "type": 1,
-      "bundleID": "com.astrio.Sofa",
-      "bundleIdentifier": "com.astrio.Sofa",
-      "version": "5.5",
-      "versionDate": "2026-12-05",
-      "fullDate": "20261205040446",
-      "size": 225418991,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png"
-    },
-    {
       "name": "BreakZero",
       "type": 2,
       "bundleID": "com.noah.breakzero",
@@ -13243,22 +13277,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png"
-    },
-    {
-      "name": "Fonts",
-      "type": 1,
-      "bundleID": "fontskeyboard.fonts",
-      "bundleIdentifier": "fontskeyboard.fonts",
-      "version": "8.4.57",
-      "versionDate": "2026-11-29",
-      "fullDate": "20261129194620",
-      "size": 67845636,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Fonts_8.4.57_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Fonts_8.4.57_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/fontskeyboard.fonts.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/fontskeyboard.fonts.png"
     },
     {
       "name": "MapleReadCX",
@@ -22292,6 +22310,42 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798628220",
+          "buildVersion": "1798628220",
+          "date": "2026-12-30",
+          "localizedDescription": "iFly 1.0.0 (build 1798628220) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+          "size": 111828768,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798617117",
+          "buildVersion": "1798617117",
+          "date": "2026-12-30",
+          "localizedDescription": "iFly 1.0.0 (build 1798617117) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798617117/iFly-1.0.0-1798617117.ipa",
+          "size": 111827816,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798610433",
+          "buildVersion": "1798610433",
+          "date": "2026-12-30",
+          "localizedDescription": "iFly 1.0.0 (build 1798610433) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
+          "size": 111822469,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798608396",
           "buildVersion": "1798608396",
           "date": "2026-12-30",
@@ -24810,12 +24864,34 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1865",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-30T18:15:56Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1865.ipa",
+          "size": 146107629,
+          "localizedDescription": "iCube nightly #1865 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1862",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-30T17:53:46Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1862/Non-Jailbroken.ipa",
+          "size": 146101082,
+          "localizedDescription": "iCube nightly #1862 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1858",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-30T10:19:34Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1858.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1858/Non-Jailbroken.ipa",
           "size": 146099530,
           "localizedDescription": "iCube nightly #1858 · unsigned iOS build"
         },
@@ -25122,7 +25198,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-26T03:14:30Z",
+          "date": "2026-12-26T03:14:48Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1673/Non-Jailbroken.ipa",
           "size": 145849589,
           "localizedDescription": "iCube nightly #1673 · unsigned iOS build"
@@ -25133,7 +25209,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-25T09:46:33Z",
+          "date": "2026-12-25T09:46:53Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1671/Non-Jailbroken.ipa",
           "size": 145848648,
           "localizedDescription": "iCube nightly #1671 · unsigned iOS build"
@@ -25885,28 +25961,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1251/Non-Jailbroken.ipa",
           "size": 145946497,
           "localizedDescription": "iCube nightly #1251 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1246",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-11T07:30:58Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1246/Non-Jailbroken.ipa",
-          "size": 146576967,
-          "localizedDescription": "iCube nightly #1246 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1244",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-11T02:38:54Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1244/Non-Jailbroken.ipa",
-          "size": 146574776,
-          "localizedDescription": "iCube nightly #1244 · unsigned iOS build"
         }
       ]
     },
