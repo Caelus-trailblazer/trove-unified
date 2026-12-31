@@ -9919,6 +9919,38 @@
       }
     },
     {
+      "name": "DtdSounds",
+      "type": 1,
+      "bundleID": "com.dtd.aroundu",
+      "bundleIdentifier": "com.dtd.aroundu",
+      "version": "2.7.1",
+      "versionDate": "2026-12-31",
+      "fullDate": "20261231072844",
+      "size": 158473389,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png"
+    },
+    {
+      "name": "Koloro",
+      "type": 1,
+      "bundleID": "org.skydomain.foodcamera",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "version": "4.6.3",
+      "versionDate": "2026-12-31",
+      "fullDate": "20261231050113",
+      "size": 105049011,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/Koloro_4.6.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/Koloro_4.6.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png"
+    },
+    {
       "name": "Camera",
       "type": 1,
       "bundleID": "com.andyworks.camera",
@@ -10045,22 +10077,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png"
-    },
-    {
-      "name": "Koloro",
-      "type": 1,
-      "bundleID": "org.skydomain.foodcamera",
-      "bundleIdentifier": "org.skydomain.foodcamera",
-      "version": "4.6.2",
-      "versionDate": "2026-12-30",
-      "fullDate": "20261230113448",
-      "size": 105059484,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Koloro_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Koloro_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png"
     },
     {
       "name": "ShutEye",
@@ -10669,22 +10685,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png"
-    },
-    {
-      "name": "DtdSounds",
-      "type": 1,
-      "bundleID": "com.dtd.aroundu",
-      "bundleIdentifier": "com.dtd.aroundu",
-      "version": "2.7",
-      "versionDate": "2026-12-25",
-      "fullDate": "20261225142730",
-      "size": 189528596,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/DtdSounds_2.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png"
     },
     {
       "name": "Fitia",
@@ -24864,12 +24864,23 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1866",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-31T03:43:44Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1866.ipa",
+          "size": 146123349,
+          "localizedDescription": "iCube nightly #1866 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1865",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-30T18:15:56Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1865.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
           "size": 146107629,
           "localizedDescription": "iCube nightly #1865 · unsigned iOS build"
         },
@@ -25187,7 +25198,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-26T06:31:07Z",
+          "date": "2026-12-26T06:31:28Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1682/Non-Jailbroken.ipa",
           "size": 145849199,
           "localizedDescription": "iCube nightly #1682 · unsigned iOS build"
@@ -25950,17 +25961,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1253/Non-Jailbroken.ipa",
           "size": 145946474,
           "localizedDescription": "iCube nightly #1253 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1251",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-11T11:25:27Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1251/Non-Jailbroken.ipa",
-          "size": 145946497,
-          "localizedDescription": "iCube nightly #1251 · unsigned iOS build"
         }
       ]
     },
