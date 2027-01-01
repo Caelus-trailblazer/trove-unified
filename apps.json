@@ -6375,18 +6375,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.7",
+      "name": "Stremio-2.0.6",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+      "developerName": "Stremio-2.0.6 x CyPwn",
+      "version": "2.0.6",
+      "versionDate": "2026-07-23",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
       "tintColor": "FFC300",
-      "size": 79974891,
+      "size": 77175193,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
       ]
     },
     {
@@ -9919,6 +9919,38 @@
       }
     },
     {
+      "name": "MDClock",
+      "type": 1,
+      "bundleID": "tech.miidii.MDClock",
+      "bundleIdentifier": "tech.miidii.MDClock",
+      "version": "2.80",
+      "versionDate": "2027-01-01",
+      "fullDate": "20270101061212",
+      "size": 297645854,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/MDClock_2.80_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/MDClock_2.80_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Pro",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png"
+    },
+    {
+      "name": "HeavyBagPro",
+      "type": 1,
+      "bundleID": "com.opentechiz.heavybagpro",
+      "bundleIdentifier": "com.opentechiz.heavybagpro",
+      "version": "2.6.9",
+      "versionDate": "2027-01-01",
+      "fullDate": "20270101050003",
+      "size": 30006407,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/HeavyBagPro_2.6.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/HeavyBagPro_2.6.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png"
+    },
+    {
       "name": "Photoleap",
       "type": 1,
       "bundleID": "com.lightricks.Enlight-Editor",
@@ -11743,22 +11775,6 @@
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png"
     },
     {
-      "name": "MDClock",
-      "type": 1,
-      "bundleID": "tech.miidii.MDClock",
-      "bundleIdentifier": "tech.miidii.MDClock",
-      "version": "2.79.1",
-      "versionDate": "2026-12-18",
-      "fullDate": "20261218074811",
-      "size": 291368716,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/MDClock_2.79.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/MDClock_2.79.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Pro",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png"
-    },
-    {
       "name": "AdobeFresco",
       "type": 1,
       "bundleID": "com.adobe.fresco.ios",
@@ -13133,22 +13149,6 @@
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fujixweekly.fujixweeklyrecipes.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fujixweekly.fujixweeklyrecipes.png"
-    },
-    {
-      "name": "HeavyBagPro",
-      "type": 1,
-      "bundleID": "com.opentechiz.heavybagpro",
-      "bundleIdentifier": "com.opentechiz.heavybagpro",
-      "version": "2.6.8",
-      "versionDate": "2026-12-04",
-      "fullDate": "20261204041643",
-      "size": 29944399,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/HeavyBagPro_2.6.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/HeavyBagPro_2.6.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png"
     },
     {
       "name": "UHF",
@@ -24912,12 +24912,67 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1933",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2027-01-01T03:01:40Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1933.ipa",
+          "size": 146255146,
+          "localizedDescription": "iCube nightly #1933 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1931",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2027-01-01T02:26:44Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1931/Non-Jailbroken.ipa",
+          "size": 146253859,
+          "localizedDescription": "iCube nightly #1931 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1928",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2027-01-01T01:02:23Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1928/Non-Jailbroken.ipa",
+          "size": 146256252,
+          "localizedDescription": "iCube nightly #1928 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1926",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-31T23:51:46Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1926/Non-Jailbroken.ipa",
+          "size": 146256603,
+          "localizedDescription": "iCube nightly #1926 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1923",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2026-12-31T23:00:09Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
+          "size": 146253447,
+          "localizedDescription": "iCube nightly #1923 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1921",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2026-12-31T22:40:11Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1921.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1921/Non-Jailbroken.ipa",
           "size": 146253328,
           "localizedDescription": "iCube nightly #1921 · unsigned iOS build"
         },
@@ -25191,7 +25246,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-29T00:45:03Z",
+          "date": "2026-12-29T00:45:13Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1739/Non-Jailbroken.ipa",
           "size": 145952909,
           "localizedDescription": "iCube nightly #1739 · unsigned iOS build"
@@ -25202,7 +25257,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-28T12:42:28Z",
+          "date": "2026-12-28T12:42:35Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1737/Non-Jailbroken.ipa",
           "size": 145929562,
           "localizedDescription": "iCube nightly #1737 · unsigned iOS build"
@@ -25213,7 +25268,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-28T12:10:28Z",
+          "date": "2026-12-28T12:10:41Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1736/Non-Jailbroken.ipa",
           "size": 145922715,
           "localizedDescription": "iCube nightly #1736 · unsigned iOS build"
@@ -25224,7 +25279,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-28T10:58:36Z",
+          "date": "2026-12-28T10:58:43Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1729/Non-Jailbroken.ipa",
           "size": 145922702,
           "localizedDescription": "iCube nightly #1729 · unsigned iOS build"
@@ -25235,7 +25290,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-28T08:20:58Z",
+          "date": "2026-12-28T08:21:04Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1714/Non-Jailbroken.ipa",
           "size": 145901269,
           "localizedDescription": "iCube nightly #1714 · unsigned iOS build"
@@ -25954,61 +26009,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1327/Non-Jailbroken.ipa",
           "size": 146120196,
           "localizedDescription": "iCube nightly #1327 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1323",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-17T05:24:46Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1323/Non-Jailbroken.ipa",
-          "size": 146113335,
-          "localizedDescription": "iCube nightly #1323 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1319",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-17T04:21:36Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1319/Non-Jailbroken.ipa",
-          "size": 146106461,
-          "localizedDescription": "iCube nightly #1319 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1317",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-16T09:59:30Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1317/Non-Jailbroken.ipa",
-          "size": 146106479,
-          "localizedDescription": "iCube nightly #1317 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1287",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-14T04:43:08Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1287/Non-Jailbroken.ipa",
-          "size": 145950803,
-          "localizedDescription": "iCube nightly #1287 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1285",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-14T03:21:13Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1285/Non-Jailbroken.ipa",
-          "size": 145950810,
-          "localizedDescription": "iCube nightly #1285 · unsigned iOS build"
         }
       ]
     },
