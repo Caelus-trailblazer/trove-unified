@@ -9919,6 +9919,38 @@
       }
     },
     {
+      "name": "DtdSounds",
+      "type": 1,
+      "bundleID": "com.dtd.aroundu",
+      "bundleIdentifier": "com.dtd.aroundu",
+      "version": "2.7.2",
+      "versionDate": "2027-01-02",
+      "fullDate": "20270102090333",
+      "size": 158883549,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png"
+    },
+    {
+      "name": "SwiftyCompiler",
+      "type": 1,
+      "bundleID": "com.hassantaleb.SwiftCompiler",
+      "bundleIdentifier": "com.hassantaleb.SwiftCompiler",
+      "version": "10.0",
+      "versionDate": "2027-01-02",
+      "fullDate": "20270102085705",
+      "size": 80638417,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SwiftyCompiler_10.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SwiftyCompiler_10.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png"
+    },
+    {
       "name": "FitnessAI",
       "type": 1,
       "bundleID": "com.jakemor.firness-ai",
@@ -10157,22 +10189,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png"
-    },
-    {
-      "name": "DtdSounds",
-      "type": 1,
-      "bundleID": "com.dtd.aroundu",
-      "bundleIdentifier": "com.dtd.aroundu",
-      "version": "2.7.1",
-      "versionDate": "2026-12-31",
-      "fullDate": "20261231072844",
-      "size": 158473389,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png"
     },
     {
       "name": "Koloro",
@@ -16029,22 +16045,6 @@
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ylee.studio.instories.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ylee.studio.instories.png"
-    },
-    {
-      "name": "SwiftyCompiler",
-      "type": 1,
-      "bundleID": "com.hassantaleb.SwiftCompiler",
-      "bundleIdentifier": "com.hassantaleb.SwiftCompiler",
-      "version": "9.19",
-      "versionDate": "2026-05-11",
-      "fullDate": "20260511231845",
-      "size": 32575445,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Subscription Unlocked",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png"
     },
     {
       "name": "PilotPro",
@@ -22310,6 +22310,18 @@
       "versions": [
         {
           "version": "1.0.0",
+          "marketingVersion": "1.0.0+1798762387",
+          "buildVersion": "1798762387",
+          "date": "2027-01-01",
+          "localizedDescription": "iFly 1.0.0 (build 1798762387) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798762387/iFly-1.0.0-1798762387.ipa",
+          "size": 111831068,
+          "minOSVersion": "17.4",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "marketingVersion": "1.0.0+1798740819",
           "buildVersion": "1798740819",
           "date": "2026-12-31",
@@ -24912,12 +24924,34 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1939",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2027-01-02T01:46:45Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1939.ipa",
+          "size": 146254551,
+          "localizedDescription": "iCube nightly #1939 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1937",
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true,
+          "date": "2027-01-02T01:05:47Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1937/Non-Jailbroken.ipa",
+          "size": 146253170,
+          "localizedDescription": "iCube nightly #1937 · unsigned iOS build"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1933",
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
           "date": "2027-01-01T03:01:40Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1933.ipa",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
           "size": 146255146,
           "localizedDescription": "iCube nightly #1933 · unsigned iOS build"
         },
@@ -25224,7 +25258,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-29T02:29:11Z",
+          "date": "2026-12-29T02:29:31Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1743/Non-Jailbroken.ipa",
           "size": 145956949,
           "localizedDescription": "iCube nightly #1743 · unsigned iOS build"
@@ -25235,7 +25269,7 @@
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true,
-          "date": "2026-12-29T01:19:05Z",
+          "date": "2026-12-29T01:19:30Z",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1741/Non-Jailbroken.ipa",
           "size": 145958398,
           "localizedDescription": "iCube nightly #1741 · unsigned iOS build"
@@ -25987,28 +26021,6 @@
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1343/Non-Jailbroken.ipa",
           "size": 146123784,
           "localizedDescription": "iCube nightly #1343 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1332",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-17T08:19:40Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1332/Non-Jailbroken.ipa",
-          "size": 146120216,
-          "localizedDescription": "iCube nightly #1332 · unsigned iOS build"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "1327",
-          "minOSVersion": "17.0",
-          "platform": "iOS",
-          "isBeta": true,
-          "date": "2026-12-17T06:38:54Z",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1327/Non-Jailbroken.ipa",
-          "size": 146120196,
-          "localizedDescription": "iCube nightly #1327 · unsigned iOS build"
         }
       ]
     },
