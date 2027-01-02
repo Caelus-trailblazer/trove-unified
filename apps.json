@@ -6375,18 +6375,18 @@
       "appID": "com.rileytestut.Delta.Alpha"
     },
     {
-      "name": "Stremio-2.0.7",
+      "name": "Stremio-2.0.6",
       "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
+      "developerName": "Stremio-2.0.6 x CyPwn",
+      "version": "2.0.6",
+      "versionDate": "2026-07-23",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.6.ipa",
       "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
+      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.6.png",
       "tintColor": "FFC300",
-      "size": 79974891,
+      "size": 77175193,
       "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
+        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
       ]
     },
     {
@@ -9919,6 +9919,22 @@
       }
     },
     {
+      "name": "Moovit",
+      "type": 1,
+      "bundleID": "com.tranzmate.tranzmate1",
+      "bundleIdentifier": "com.tranzmate.tranzmate1",
+      "version": "5.208.1",
+      "versionDate": "2027-01-02",
+      "fullDate": "20270102133657",
+      "size": 126263790,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/Moovit_5.208.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/Moovit_5.208.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png"
+    },
+    {
       "name": "DtdSounds",
       "type": 1,
       "bundleID": "com.dtd.aroundu",
@@ -10685,22 +10701,6 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png"
-    },
-    {
-      "name": "Moovit",
-      "type": 1,
-      "bundleID": "com.tranzmate.tranzmate1",
-      "bundleIdentifier": "com.tranzmate.tranzmate1",
-      "version": "5.208.0",
-      "versionDate": "2026-12-27",
-      "fullDate": "20261227191600",
-      "size": 125329605,
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Moovit_5.208.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Moovit_5.208.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "developerName": "",
-      "localizedDescription": "Injected with Premium",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png"
     },
     {
       "name": "LookUp",
